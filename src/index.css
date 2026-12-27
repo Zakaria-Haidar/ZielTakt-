@@ -385,3 +385,23 @@ html:lang(ar) .text-xs { font-size: 0.8125rem; line-height: 1.6; }
   .zt-ember, .zt-ember::before, .zt-ember::after { animation: none; }
   .zt-ember { box-shadow: 0 8px 30px -10px rgb(190 18 32 / 0.7); }
 }
+
+/* ===== Phones: fast first. =====
+   The particle field is a still picture (same look, no script, no frames) and the
+   decorative loops stand still. Desktop keeps all motion. */
+.zt-stars { display: none; }
+@media (max-width: 767px), (pointer: coarse) and (max-height: 500px) {
+  .zt-stars {
+    display: block;
+    background: url('/particles-phone.webp') center / cover no-repeat;
+    -webkit-mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+    mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+  }
+  .zt-stars-section {
+    opacity: 0.5;
+    -webkit-mask-image: linear-gradient(to bottom, transparent, black 25%, black 75%, transparent);
+    mask-image: linear-gradient(to bottom, transparent, black 25%, black 75%, transparent);
+  }
+  .zt-ember, .zt-ember::before, .zt-ember::after, .zt-ring-flow { animation: none; }
+  .zt-ember { box-shadow: 0 8px 30px -10px rgb(190 18 32 / 0.7); }
+}

@@ -13,20 +13,28 @@ import hasWebGL from '@/lib/webgl';
 // canvas-2D field instead of crashing the hero.
 const HeroScene = lazy(() => import('./HeroScene').catch(() => ({ default: () => <ParticleCanvas variant="hero" /> })));
 const SCENE_MQ = '(min-width: 768px) and (prefers-reduced-motion: no-preference)';
+// Phones (also held sideways) get a still picture of the field: it is there with the
+// first paint and costs no script, battery or frames. See .zt-stars in index.css.
+const PHONE_MQ = '(max-width: 767px), (pointer: coarse) and (max-height: 500px)';
 
 
 // The particle field is the only background, so a reload never shows a different
-// animation first: capable desktops get the WebGL field, phones, no-WebGL and
-// reduced-motion visitors the canvas-2D one. Both fade in from the plain background.
+// animation first: capable desktops get the WebGL field, no-WebGL and reduced-motion
+// desktops the canvas-2D one, phones the still picture.
 function HeroBackground() {
   const [mode, setMode] = useState(null); // null until we know the screen
 
   useEffect(() => {
     const desktop = window.matchMedia(SCENE_MQ);
-    const pick = () => setMode(desktop.matches && hasWebGL() ? 'webgl' : 'canvas');
+    const phone = window.matchMedia(PHONE_MQ);
+    const pick = () => setMode(phone.matches ? null : desktop.matches && hasWebGL() ? 'webgl' : 'canvas');
     pick();
     desktop.addEventListener('change', pick);
-    return () => desktop.removeEventListener('change', pick);
+    phone.addEventListener('change', pick);
+    return () => {
+      desktop.removeEventListener('change', pick);
+      phone.removeEventListener('change', pick);
+    };
   }, []);
 
   if (mode === 'canvas') return <ParticleCanvas variant="hero" />;
@@ -50,6 +58,7 @@ export default function Hero() {
       {/* Ambient background glow — desktop only. A large `filter: blur()`
           radius is expensive on mobile GPUs and, unlike our backdrop-filter
           and gem-spin rules, nothing was turning this off on phones. */}
+      <div className="zt-stars absolute inset-0 pointer-events-none" aria-hidden="true" />
       <HeroBackground />
       <div className="hidden md:block absolute top-1/4 right-1/4 w-[600px] h-[600px] rounded-full bg-neon/3 blur-[200px] pointer-events-none" />
       <div className="hidden md:block absolute bottom-0 left-0 w-[400px] h-[400px] rounded-full bg-neon-dark/5 blur-[150px] pointer-events-none" />
