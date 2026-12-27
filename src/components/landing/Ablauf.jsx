@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react';
-import { motion, useMotionValueEvent, useReducedMotion, useScroll, useSpring } from 'framer-motion';
+import { motion, useMotionValueEvent, useScroll, useSpring } from 'framer-motion';
+import useReducedMotionSafe from '@/hooks/useReducedMotionSafe';
 import SectionDivider from './SectionDivider';
 import SectionParticles from './SectionParticles';
 import useLang from '@/i18n/useLang';
@@ -7,7 +8,7 @@ import useLang from '@/i18n/useLang';
 export default function Ablauf() {
   const { t } = useLang();
   const steps = t('process.steps', { returnObjects: true });
-  const reduce = useReducedMotion();
+  const reduce = useReducedMotionSafe();
   const railRef = useRef(null);
   // Scroll-scrubbed "circuit": the rail fills as the steps scroll through, and each
   // step lights up once the fill reaches it. Transform-only (scaleX / scaleY).

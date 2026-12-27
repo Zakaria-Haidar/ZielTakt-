@@ -170,7 +170,7 @@ export default function Services() {
         >
           <p className="text-datagrey text-sm">
             {t('services.unsure')}{' '}
-            <a href={href('contact')} className="text-neon-ink hover:underline font-medium group inline-flex items-center gap-1">
+            <a href={href('contact')} className="text-neon-ink hover:underline font-medium group inline-flex items-center gap-1 py-2 -my-2">
               {t('services.unsureLink')} <Arrow />
             </a>
           </p>

@@ -110,7 +110,7 @@ export default function GoalPicker() {
                   <GlassButton href={CAL_URL ?? href('contact')} external={Boolean(CAL_URL)} className="!px-6 !py-3 !text-sm">
                     {t('goals.cta')}
                   </GlassButton>
-                  <a href="#preise" className="text-neon-ink text-sm font-medium hover:underline">{t('goals.seePrices')}</a>
+                  <a href="#preise" className="inline-block py-2 -my-2 text-neon-ink text-sm font-medium hover:underline">{t('goals.seePrices')}</a>
                 </div>
               </motion.div>
             </AnimatePresence>

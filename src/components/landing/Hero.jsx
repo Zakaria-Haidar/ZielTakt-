@@ -54,10 +54,10 @@ export default function Hero() {
       <div className="hidden md:block absolute top-1/4 right-1/4 w-[600px] h-[600px] rounded-full bg-neon/3 blur-[200px] pointer-events-none" />
       <div className="hidden md:block absolute bottom-0 left-0 w-[400px] h-[400px] rounded-full bg-neon-dark/5 blur-[150px] pointer-events-none" />
 
-      <div className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 w-full pt-32 pb-20 md:pt-40 md:pb-32">
+      <div className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 w-full pt-32 max-[359px]:pt-24 pb-20 md:pt-40 md:pb-32">
         <div className="grid grid-cols-1 lg:grid-cols-5 gap-12 lg:gap-8 items-center">
           {/* Text column (start side: left in German, right in Arabic) */}
-          <div className="lg:col-span-3 space-y-6">
+          <div className="lg:col-span-3 space-y-6 max-[359px]:space-y-4">
             <div
               className="inline-flex items-center gap-2 glass rounded-full px-4 py-1.5"
             >
@@ -68,7 +68,7 @@ export default function Hero() {
             </div>
 
             <h1
-              className="font-heading font-bold text-titanium leading-[0.95] tracking-[-0.04em] [text-wrap:balance]"
+              className="font-heading font-bold text-titanium leading-[0.95] tracking-[-0.04em] [text-wrap:balance] max-[359px]:!text-[2.1rem]"
               style={{ fontSize: 'clamp(2.5rem, min(5.4vw, 10vh), 4.6rem)' }}
             >
               {t('hero.titleStart')}{' '}
@@ -76,7 +76,7 @@ export default function Hero() {
             </h1>
 
             <p
-              className="text-datagrey text-lg md:text-xl max-w-lg leading-relaxed"
+              className="text-datagrey text-lg max-[359px]:text-base md:text-xl max-w-lg leading-relaxed"
               style={{ lineHeight: '1.6' }}
             >
               {t('hero.text')}
@@ -84,7 +84,7 @@ export default function Hero() {
 
             <div className="flex flex-wrap gap-4">
               {/* Books the Cal.com call once CAL_URL is set; until then scrolls to the contact form. */}
-              <GlassButton href={CAL_URL ?? href('contact')} external={Boolean(CAL_URL)} variant="cta" className="max-sm:w-full max-sm:!px-4 max-sm:!text-[15px]">
+              <GlassButton href={CAL_URL ?? href('contact')} external={Boolean(CAL_URL)} variant="cta" className="max-sm:w-full max-sm:text-center max-sm:!px-4 max-sm:!text-[15px]">
                 {t('hero.ctaPrimary')}
               </GlassButton>
               <GlassButton href={whatsappHref(t('whatsapp.message'))} variant="secondary" className="max-md:hidden" external>

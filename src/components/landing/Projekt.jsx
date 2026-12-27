@@ -109,7 +109,7 @@ export default function Projekt() {
                     href={project.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 text-neon-ink text-sm font-medium hover:underline group"
+                    className="inline-flex items-center gap-2 py-2 -my-2 text-neon-ink text-sm font-medium hover:underline group"
                   >
                     {t('projects.viewSite')}
                     <Arrow />

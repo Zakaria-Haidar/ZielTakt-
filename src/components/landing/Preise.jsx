@@ -223,7 +223,7 @@ export default function Preise() {
                 </div>
                 <div className="text-end whitespace-nowrap">
                   <div className="font-heading font-bold text-neon-ink text-sm">{a.price}</div>
-                  <div className="text-datagrey text-[11px] mt-0.5">{a.chf}</div>
+                  {a.chf !== a.price && <div className="text-datagrey text-[11px] mt-0.5">{a.chf}</div>}
                 </div>
               </motion.div>
             ))}

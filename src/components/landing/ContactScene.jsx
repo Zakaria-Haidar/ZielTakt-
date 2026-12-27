@@ -62,7 +62,8 @@ function Aurora({ container }) {
 
   useEffect(() => {
     const onMove = (e) => {
-      const r = container.current.getBoundingClientRect();
+      const r = container.current?.getBoundingClientRect();
+      if (!r) return;
       mouse.current.x = (e.clientX - r.left) / r.width;
       mouse.current.y = 1 - (e.clientY - r.top) / r.height;
     };

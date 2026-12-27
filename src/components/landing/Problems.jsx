@@ -1,5 +1,6 @@
 import { useState } from 'react';
-import { motion, useReducedMotion } from 'framer-motion';
+import { motion } from 'framer-motion';
+import useReducedMotionSafe from '@/hooks/useReducedMotionSafe';
 import { SearchX, Star, MessageCircleOff, UserX } from 'lucide-react';
 import SectionDivider from './SectionDivider';
 import { Arrow } from './icons';
@@ -11,7 +12,7 @@ const icons = [SearchX, Star, MessageCircleOff, UserX];
 
 export default function Problems() {
   const { t, href } = useLang();
-  const reduce = useReducedMotion();
+  const reduce = useReducedMotionSafe();
   // "Signal lost -> back online": the cards start dim; one cyan scan line sweeps
   // across the grid when it enters view and lights each card as it passes.
   // Text is never hidden; reduced motion starts lit.
@@ -98,7 +99,7 @@ export default function Problems() {
           className="mt-12 text-center text-datagrey text-sm"
         >
           {t('problems.footer')}{' '}
-          <a href={href('services')} className="text-neon-ink hover:underline font-medium group inline-flex items-center gap-1">
+          <a href={href('services')} className="text-neon-ink hover:underline font-medium group inline-flex items-center gap-1 py-2 -my-2">
             {t('problems.footerLink')} <Arrow />
           </a>
         </motion.p>

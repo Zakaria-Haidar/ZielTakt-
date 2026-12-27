@@ -32,6 +32,15 @@ export default function FloatingContact() {
   const [chatOpen, setChatOpen] = useState(false);
   const [chatMounted, setChatMounted] = useState(false);
   const [teaser, setTeaser] = useState(false);
+  const [past, setPast] = useState(false);
+
+  // Phones: the chat bubble stays off the first screen, where it covered the text.
+  useEffect(() => {
+    const onScroll = () => setPast(window.scrollY > window.innerHeight * 0.5);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
 
   // Small teaser bubble on desktop after 8 s, once per visit.
   useEffect(() => {
@@ -139,7 +148,7 @@ export default function FloatingContact() {
       {!chatOpen && (
         <button
           {...chatButtonProps}
-          className="md:hidden fixed end-4 z-[91] w-14 h-14 rounded-full flex items-center justify-center text-on-neon bg-gradient-to-br from-neon to-neon-dark"
+          className={`md:hidden fixed end-4 z-[91] w-12 h-12 rounded-full flex items-center justify-center text-on-neon bg-gradient-to-br from-neon to-neon-dark ${past ? '' : 'invisible'}`}
           style={{ bottom: 'calc(4.75rem + env(safe-area-inset-bottom))', boxShadow: '0 0 20px rgba(0,224,255,0.45)' }}
         >
           <MessageCircle className="w-6 h-6" />

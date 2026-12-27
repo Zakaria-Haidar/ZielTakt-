@@ -57,7 +57,8 @@ export default function ParticleCanvas({ variant = 'hero' }) {
 
     let W = 0, H = 0, grid = null, pts = null, rands = null;
     const resize = () => {
-      const r = wrap.current.getBoundingClientRect();
+      const r = wrap.current?.getBoundingClientRect();
+      if (!r) return;
       const dpr = Math.min(window.devicePixelRatio || 1, 2);
       W = r.width; H = r.height;
       el.width = Math.round(W * dpr); el.height = Math.round(H * dpr);
@@ -78,13 +79,15 @@ export default function ParticleCanvas({ variant = 'hero' }) {
 
     const pointer = { x: 0, y: 0, tx: 0, ty: 0 };
     const onMove = (e) => {
-      const r = wrap.current.getBoundingClientRect();
+      const r = wrap.current?.getBoundingClientRect();
+      if (!r || !grid) return;
       pointer.tx = ((e.clientX - r.left) / r.width - 0.5) * grid.width * 0.8;
       pointer.ty = -((e.clientY - r.top) / r.height - 0.5) * grid.height * 0.8;
     };
 
     let time = 0;
     const draw = () => {
+      if (!rands) return;
       ctx.clearRect(0, 0, W, H);
       const f = H / 2 / Math.tan(FOV / 2);
       const t = time * 0.15;

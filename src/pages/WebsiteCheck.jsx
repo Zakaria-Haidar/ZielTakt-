@@ -103,7 +103,7 @@ function LeadForm({ url, result }) {
 }
 
 function Speed({ speed }) {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   if (!speed || (speed !== 'loading' && !speed.available)) return null;
   return (
     <div className="glass rounded-2xl p-5" aria-live="polite">
@@ -114,7 +114,7 @@ function Speed({ speed }) {
         <>
           <p className="mt-2 text-titanium">
             <span className={`font-heading font-bold text-3xl ${tone(speed.score)}`}>{speed.score}</span> {t('check.speed.score')}
-            {speed.lcp !== null && <span className="text-datagrey"> · {t('check.speed.lcp', { lcp: speed.lcp })}</span>}
+            {speed.lcp !== null && <span className="text-datagrey"> · {t('check.speed.lcp', { lcp: speed.lcp.toLocaleString(lang === 'de' ? 'de-DE' : 'en-US') })}</span>}
           </p>
           <p className="mt-1 text-datagrey text-xs">{t('check.speed.source')}</p>
         </>

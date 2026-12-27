@@ -132,7 +132,7 @@ export default function TownPage({ stadt }) {
                         href={ref.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-2 text-neon-ink text-sm font-medium hover:underline group"
+                        className="inline-flex items-center gap-2 py-2 -my-2 text-neon-ink text-sm font-medium hover:underline group"
                       >
                         Website ansehen
                         <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
@@ -205,7 +205,7 @@ export default function TownPage({ stadt }) {
                   WhatsApp {WHATSAPP_DISPLAY}
                 </a>
               </div>
-              <a href="/#contact" className="relative inline-flex items-center gap-2 text-neon-ink text-sm font-medium hover:underline group">
+              <a href="/#contact" className="relative inline-flex items-center gap-2 py-2 -my-2 text-neon-ink text-sm font-medium hover:underline group">
                 Zum Kontaktformular
                 <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
               </a>

@@ -102,7 +102,8 @@ function Field({ grid, container, rotation = -0.9, opacity = 1, size = 1, scroll
   useEffect(() => {
     // Pointer position relative to the scene's own box (hero or section).
     const onMove = (e) => {
-      const r = container.current.getBoundingClientRect();
+      const r = container.current?.getBoundingClientRect();
+      if (!r) return;
       mouse.current.x = ((e.clientX - r.left) / r.width - 0.5) * width * 0.8;
       mouse.current.y = -((e.clientY - r.top) / r.height - 0.5) * height * 0.8;
     };

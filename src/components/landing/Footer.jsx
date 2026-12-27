@@ -55,7 +55,7 @@ export default function Footer() {
           {/* Brand */}
           <div className="col-span-2 md:col-span-3 lg:col-span-1 space-y-4">
             <div className="flex items-center gap-2">
-              <a href={homePath(lang)}><img src="/zieltakt-logo.webp" alt="ZielTakt" width="420" height="89" className="zt-logo h-7 w-auto" /></a>
+              <a href={homePath(lang)} className="inline-block py-1.5"><img src="/zieltakt-logo.webp" alt="ZielTakt" width="420" height="89" className="zt-logo h-7 w-auto" /></a>
             </div>
             <p className="text-datagrey text-sm leading-relaxed max-w-xs">
               {t('footer.tagline')}
@@ -65,12 +65,12 @@ export default function Footer() {
           {/* Navigation */}
           <div className="space-y-4">
             <span className="text-datagrey text-xs tracking-widest uppercase">{t('footer.navigation')}</span>
-            <div className="flex flex-col gap-2">
+            <div className="flex flex-col lg:gap-2">
               {navLinks.map((link) => (
                 <a
                   key={link.id}
                   href={href(link.id)}
-                  className="text-titanium/70 text-sm hover:text-neon-ink transition-colors duration-300"
+                  className="py-1.5 lg:py-0 text-titanium/70 text-sm hover:text-neon-ink transition-colors duration-300"
                 >
                   {link.label}
                 </a>
@@ -81,13 +81,13 @@ export default function Footer() {
           {/* Einsatzgebiet: town landing pages (German) */}
           <div className="space-y-4">
             <span className="text-datagrey text-xs tracking-widest uppercase">{t('footer.area')}</span>
-            <div className="flex flex-col gap-2">
+            <div className="flex flex-col lg:gap-2">
               {staedte.map((stadt) => (
                 <a
                   key={stadt.slug}
                   href={townPath(stadt)}
                   hrefLang="de"
-                  className="text-titanium/70 text-sm hover:text-neon-ink transition-colors duration-300"
+                  className="py-1.5 lg:py-0 text-titanium/70 text-sm hover:text-neon-ink transition-colors duration-300"
                 >
                   {t('footer.townLink', { city: stadt.stadt })}
                 </a>
@@ -98,18 +98,18 @@ export default function Footer() {
           {/* Kontakt */}
           <div className="col-span-2 md:col-span-1 space-y-4">
             <span className="text-datagrey text-xs tracking-widest uppercase">{t('footer.contact')}</span>
-            <div className="flex flex-col gap-2">
-              <a href={`mailto:${CONTACT_EMAIL}`} className="text-titanium/70 text-sm hover:text-neon-ink transition-colors duration-300 break-all">
+            <div className="flex flex-col lg:gap-2">
+              <a href={`mailto:${CONTACT_EMAIL}`} className="py-1.5 lg:py-0 text-titanium/70 text-sm hover:text-neon-ink transition-colors duration-300 break-all">
                 <bdi dir="ltr">{CONTACT_EMAIL}</bdi>
               </a>
-              <a href={PHONE_HREF} className="text-titanium/70 text-sm hover:text-neon-ink transition-colors duration-300">
+              <a href={PHONE_HREF} className="py-1.5 lg:py-0 text-titanium/70 text-sm hover:text-neon-ink transition-colors duration-300">
                 {t('footer.phonePrefix')} <bdi dir="ltr">{PHONE_DISPLAY}</bdi>
               </a>
-              <a href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer" className="text-titanium/70 text-sm hover:text-neon-ink transition-colors duration-300">
+              <a href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer" className="py-1.5 lg:py-0 text-titanium/70 text-sm hover:text-neon-ink transition-colors duration-300">
                 {t('footer.whatsappPrefix')} <bdi dir="ltr">{WHATSAPP_DISPLAY}</bdi>
               </a>
-              <span className="text-titanium/70 text-sm">{t('footer.location')}</span>
-              <a href={GOOGLE_PROFILE_URL} target="_blank" rel="noopener noreferrer" className="text-titanium/70 text-sm hover:text-neon-ink transition-colors duration-300">
+              <span className="py-1.5 lg:py-0 text-titanium/70 text-sm">{t('footer.location')}</span>
+              <a href={GOOGLE_PROFILE_URL} target="_blank" rel="noopener noreferrer" className="py-1.5 lg:py-0 text-titanium/70 text-sm hover:text-neon-ink transition-colors duration-300">
                 {t('footer.reviews')}
               </a>
             </div>
@@ -143,8 +143,8 @@ export default function Footer() {
             {t('footer.rights', { year: new Date().getFullYear() })}
           </span>
           <div className="flex gap-6">
-            <a href="/impressum" hrefLang="de" className="text-titanium/80 text-sm hover:text-neon-ink transition-colors">{t('footer.imprint')}</a>
-            <a href="/datenschutz" hrefLang="de" className="text-titanium/80 text-sm hover:text-neon-ink transition-colors">{t('footer.privacy')}</a>
+            <a href="/impressum" hrefLang="de" className="py-2 text-titanium/80 text-sm hover:text-neon-ink transition-colors">{t('footer.imprint')}</a>
+            <a href="/datenschutz" hrefLang="de" className="py-2 text-titanium/80 text-sm hover:text-neon-ink transition-colors">{t('footer.privacy')}</a>
           </div>
         </div>
       </div>

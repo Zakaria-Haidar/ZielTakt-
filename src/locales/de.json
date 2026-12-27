@@ -335,7 +335,7 @@
   },
   "partner": {
     "badge": "Partner-Programm",
-    "title": "Kennst du ein Unternehmen, das eine neue Website braucht?",
+    "title": "Kennen Sie ein Unternehmen, das eine neue Website braucht?",
     "text": "Fotografen, Druckereien, Berater oder einfach gute Kontakte: Wer uns einen Kunden vermittelt, der abschließt, bekommt {{pct}} % des Projektwerts als Dankeschön. Keine Vertragsbindung, keine Bedingungen im Kleingedruckten.",
     "cta": "Partner werden",
     "presetSubject": "Partner-Anfrage"
@@ -376,7 +376,7 @@
         "a": "Nach dem Launch übergeben wir die Website, zeigen Ihnen die wichtigsten Funktionen und richten die Google-Sichtbarkeit ein (Google-Unternehmensprofil, Search Console). Danach kümmern wir uns im Rahmen Ihres Monatspakets um Technik, Sicherheit und Sichtbarkeit."
       },
       {
-        "q": "Arbeitet ihr auch mit Kunden in der Schweiz?",
+        "q": "Arbeiten Sie auch mit Kunden in der Schweiz?",
         "a": "Ja. Wir sitzen in Konstanz direkt an der Grenze und betreuen Kunden in der gesamten Region, auch auf der Schweizer Seite. Persönliche Termine nach Vereinbarung."
       }
     ]

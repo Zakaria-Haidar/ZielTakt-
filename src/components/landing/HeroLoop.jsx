@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
-import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
+import { AnimatePresence, motion } from 'framer-motion';
+import useReducedMotionSafe from '@/hooks/useReducedMotionSafe';
 import { CalendarCheck, Globe, MessageSquare, Search, Star } from 'lucide-react';
 import useLang from '@/i18n/useLang';
 
@@ -29,7 +30,7 @@ const pos = (i, mirror) => {
 
 export default function HeroLoop() {
   const { t, isRtl } = useLang();
-  const reduce = useReducedMotion();
+  const reduce = useReducedMotionSafe();
   const steps = t('loop.steps', { returnObjects: true });
   const ref = useRef(null);
   // `turn` only grows, so the travelling light always moves forward.
