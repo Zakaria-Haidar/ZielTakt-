@@ -4,6 +4,7 @@
 //   POST /api/contact  -> sends the contact form as a plain-text e-mail through
 //                         Cloudflare Email Routing (send_email binding CONTACT_EMAIL).
 import { EmailMessage } from 'cloudflare:email';
+import { handleCheck } from './check.js';
 
 const FROM_NAME = 'Website ZielTakt';
 const FROM_ADDRESS = 'kontakt@zieltakt.de';
@@ -119,6 +120,7 @@ export default {
   async fetch(request, env) {
     const { pathname } = new URL(request.url);
     if (pathname === '/api/contact') return handleContact(request, env);
+    if (pathname === '/api/check' || pathname === '/api/check/speed') return handleCheck(request, env);
     return json({ ok: false, error: 'Not found' }, 404);
   },
 };

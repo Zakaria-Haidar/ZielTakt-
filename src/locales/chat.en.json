@@ -29,7 +29,7 @@
       "id": "prices",
       "label": "Pricing",
       "keywords": ["price", "prices", "pricing", "cost", "costs", "how much", "expensive", "cheap", "budget", "fee", "fees", "euro", "franc", "francs", "package", "packages", "monthly", "per month", "quote", "rates"],
-      "answer": "Our packages are called ZielTakt Komplett – a one-time setup plus a fixed monthly fee:\n\n• Start: €790 + €149/month (CH: CHF 990 + CHF 179)\n• Pro: €1,490 + €349/month (CH: CHF 1,890 + CHF 399) – most popular\n• Partner: €2,900 + €590–790/month + ad budget (CH: CHF 3,490 + CHF 690–890)\n\nThe monthly fee covers hosting, security, small changes and – depending on the package – Google Profile care and reports. 12-month minimum term. No VAT is charged (§ 19 UStG, German small business rule).",
+      "answer": "Our packages are called ZielTakt Komplett – a one-time setup plus a fixed monthly fee:\n\n• Start: €490 + €149/month (CH: CHF 550 + CHF 169)\n• Pro: €1,490 + €299/month (CH: CHF 1,690 + CHF 339) – most popular\n• Partner: €2,900 + €590–790/month + ad budget (CH: CHF 3,290 + CHF 670–890)\n\nThe monthly fee covers hosting, security, small changes and – depending on the package – Google Profile care and reports. 12-month minimum term. No VAT is charged (§ 19 UStG, German small business rule).",
       "chips": ["packageDiff", "contract", "duration", "book"],
       "actions": ["prices"]
     },
@@ -107,7 +107,7 @@
       "id": "switzerland",
       "label": "Clients in Switzerland",
       "keywords": ["switzerland", "swiss", "chf", "kreuzlingen", "zurich", "zürich", "st gallen", "thurgau", "frauenfeld", "schaffhausen", "winterthur"],
-      "answer": "Yes, gladly. We're in Konstanz, right on the border, and work with businesses on both sides. All prices are also available in CHF – e.g. the Pro package: CHF 1,890 + CHF 399/month.",
+      "answer": "Yes, gladly. We're in Konstanz, right on the border, and work with businesses on both sides. All prices are also available in CHF – e.g. the Pro package: CHF 1,690 + CHF 339/month.",
       "chips": ["prices", "book"]
     },
     {

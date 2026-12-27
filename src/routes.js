@@ -5,10 +5,11 @@ import { CONTACT_EMAIL, GOOGLE_PROFILE_URL, INSTAGRAM_URL, PHONE_DISPLAY } from 
 import de from '@/locales/de.json';
 import en from '@/locales/en.json';
 import ar from '@/locales/ar.json';
-import { LANGUAGES } from '@/i18n/languages';
+import { LANGUAGES, checkPath } from '@/i18n/languages';
 
 export const SITE_URL = 'https://www.zieltakt.de';
-export const OG_IMAGE = `${SITE_URL}/zieltakt-logo.png`;
+export const OG_IMAGE = `${SITE_URL}/og-image.jpg`;
+const LOGO = `${SITE_URL}/zieltakt-logo.png`;
 
 const COUNTRY_NAMES = { DE: 'Deutschland', CH: 'Schweiz' };
 
@@ -21,6 +22,18 @@ const HOME_ALTERNATES = [
   { hreflang: 'x-default', href: absolute(LANGUAGES.de.path) },
 ];
 
+const CHECK_ALTERNATES = [
+  ...Object.values(LANGUAGES).map((l) => ({ hreflang: l.hreflang, href: absolute(checkPath(l.code)) })),
+  { hreflang: 'x-default', href: absolute(checkPath('de')) },
+];
+
+const checkRoute = (code, extra) => ({
+  path: checkPath(code),
+  alternates: CHECK_ALTERNATES,
+  sitemap: { changefreq: 'monthly', priority: '0.8' },
+  ...extra,
+});
+
 // Service-area business: LocalBusiness with the city only (no street address shown).
 const homeJsonLd = {
   '@context': 'https://schema.org',
@@ -28,7 +41,7 @@ const homeJsonLd = {
   '@id': `${SITE_URL}/#business`,
   name: 'ZielTakt',
   url: `${SITE_URL}/`,
-  logo: OG_IMAGE,
+  logo: LOGO,
   image: OG_IMAGE,
   telephone: PHONE_DISPLAY,
   email: CONTACT_EMAIL,
@@ -36,6 +49,13 @@ const homeJsonLd = {
   address: { '@type': 'PostalAddress', addressLocality: 'Konstanz', addressRegion: 'Baden-Württemberg', addressCountry: 'DE' },
   areaServed: staedte.map((stadt) => ({ '@type': 'City', name: stadt.stadt })),
   knowsLanguage: ['de', 'ar', 'en'],
+  description: 'Webdesign, Local SEO und Automatisierung für Betriebe am Bodensee und in der Schweiz.',
+  hasOfferCatalog: {
+    '@type': 'OfferCatalog',
+    name: 'Leistungen',
+    itemListElement: ['Webdesign', 'Local SEO & Google-Unternehmensprofil', 'Online-Terminbuchung', 'Automatisierung & AI-Assistenten', 'Individuelle Entwicklung']
+      .map((name) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name } })),
+  },
   sameAs: [GOOGLE_PROFILE_URL, INSTAGRAM_URL],
 };
 
@@ -66,7 +86,7 @@ function townJsonLd(stadt) {
       '@id': `${SITE_URL}/#business`,
       name: 'ZielTakt',
       url: `${SITE_URL}/`,
-      logo: OG_IMAGE,
+      logo: LOGO,
       image: OG_IMAGE,
       telephone: PHONE_DISPLAY,
       email: CONTACT_EMAIL,
@@ -99,12 +119,12 @@ export const routes = [
   {
     path: '/',
     lang: 'de-DE',
-    title: 'ZielTakt – Digitales Wachstumssystem für lokale Unternehmen in Konstanz',
+    title: 'Webdesign Konstanz: Websites für Betriebe am Bodensee | ZielTakt',
     description:
-      'ZielTakt aus Konstanz: ein digitales Wachstumssystem aus Website, Google-Sichtbarkeit, Online-Buchung und Automatisierung. Damit lokale Kunden Sie finden und einfach Kontakt aufnehmen – für Unternehmen in der DACH-Region.',
-    ogTitle: 'ZielTakt – Webdesign Studio Konstanz',
+      'Webdesign aus Konstanz: Websites, Google-Sichtbarkeit und Automatisierung für Betriebe am Bodensee und in der Schweiz. Erstgespräch kostenlos.',
+    ogTitle: 'ZielTakt – Webdesign für mehr Anfragen am Bodensee',
     ogDescription:
-      'Professionelle Websites für Unternehmen am Bodensee: modernes Design, lokale Google-Sichtbarkeit und Online-Buchung aus einer Hand.',
+      'Website, Google-Sichtbarkeit und Automatisierung aus einer Hand. Für Betriebe am Bodensee und in der Schweiz.',
     alternates: HOME_ALTERNATES,
     jsonLd: [homeJsonLd, faqJsonLd(de)],
     sitemap: { changefreq: 'monthly', priority: '1.0' },
@@ -113,10 +133,10 @@ export const routes = [
     path: '/en',
     lang: 'en',
     ogLocale: 'en_GB',
-    title: 'ZielTakt – Websites & Google visibility for local businesses | Konstanz',
+    title: 'Web Design Konstanz: Websites & Google Visibility | ZielTakt',
     description:
-      'ZielTakt from Konstanz: professional websites, Google visibility, reviews, WhatsApp and online booking for local businesses in Germany and Switzerland. Free intro call in English, German or Arabic.',
-    ogTitle: 'ZielTakt – Web design studio Konstanz',
+      'Web design from Konstanz: websites, Google visibility and automation for local businesses at Lake Constance. Free first call in English, German or Arabic.',
+    ogTitle: 'ZielTakt – Web design for more enquiries at Lake Constance',
     ogDescription:
       'Websites for businesses around Lake Constance: modern design, local Google visibility and online booking from one source.',
     alternates: HOME_ALTERNATES,
@@ -128,9 +148,9 @@ export const routes = [
     lang: 'ar',
     dir: 'rtl',
     ogLocale: 'ar_AR',
-    title: 'ZielTakt – مواقع إلكترونية وظهور على Google للشركات في ألمانيا',
+    title: 'تصميم مواقع في كونستانس وظهور على Google | ZielTakt',
     description:
-      'ZielTakt من كونستانس: موقع احترافي، وظهور على Google وخرائط Google، وتقييمات، وتواصل عبر واتساب وحجز مواعيد عبر الإنترنت. لتجد شركتك عملاء جدداً وموظفين. استشارة بالعربية أو الألمانية.',
+      'تصميم مواقع وظهور على Google وأتمتة للمشاريع المحلية حول بحيرة كونستانس وفي سويسرا. استشارة أولى مجانية بالعربية أو الألمانية.',
     ogTitle: 'ZielTakt – عملاء جدد لمشروعك عبر Google',
     ogDescription:
       'مواقع عصرية، وظهور محلي على Google، وتقييمات، وواتساب وحجز مواعيد، من مصدر واحد. استشارة مجانية بالعربية.',
@@ -138,6 +158,24 @@ export const routes = [
     jsonLd: [homeJsonLd, faqJsonLd(ar)],
     sitemap: { changefreq: 'monthly', priority: '0.9' },
   },
+  checkRoute('de', {
+    lang: 'de-DE',
+    title: 'Kostenloser Website-Check: Wo verlieren Sie Anfragen? | ZielTakt',
+    description: 'Prüfen Sie Ihre Website kostenlos: Google-Sichtbarkeit, Handy-Tauglichkeit und Kontaktwege. Ergebnis in Sekunden, ohne Anmeldung.',
+  }),
+  checkRoute('en', {
+    lang: 'en',
+    ogLocale: 'en_GB',
+    title: 'Free Website Check: where do you lose enquiries? | ZielTakt',
+    description: 'Check your website for free: Google visibility, phone readiness and contact options. Result in seconds, no sign-up.',
+  }),
+  checkRoute('ar', {
+    lang: 'ar',
+    dir: 'rtl',
+    ogLocale: 'ar_AR',
+    title: 'فحص مجاني لموقعك: أين تخسر الزبائن؟ | ZielTakt',
+    description: 'افحص موقعك مجانًا: الظهور على Google، التوافق مع الهاتف وطرق التواصل. النتيجة خلال ثوانٍ ودون تسجيل.',
+  }),
   {
     path: '/impressum',
     lang: 'de-DE',

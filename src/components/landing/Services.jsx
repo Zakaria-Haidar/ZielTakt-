@@ -95,10 +95,10 @@ export default function Services() {
                     i <= active ? 'bg-neon shadow-[0_0_10px_rgb(0_224_255/0.8)]' : 'bg-border'
                   }`}
                 />
-                <span className={`font-heading font-bold text-sm tabular-nums transition-colors duration-500 ${i === active ? 'text-neon-ink' : 'text-datagrey/60'}`}>
+                <span className={`font-heading font-bold text-sm tabular-nums transition-colors duration-500 ${i === active ? 'text-neon-ink' : 'text-datagrey'}`}>
                   {String(i + 1).padStart(2, '0')}
                 </span>
-                <span className={`text-sm transition-colors duration-500 ${i === active ? 'text-titanium' : 'text-datagrey/70'}`}>
+                <span className={`text-sm transition-colors duration-500 ${i === active ? 'text-titanium' : 'text-datagrey'}`}>
                   {phase.title}
                 </span>
               </li>
@@ -134,7 +134,7 @@ export default function Services() {
                   <div className="w-12 h-12 rounded-xl bg-neon/5 border border-neon/10 flex items-center justify-center group-hover:glow-blue transition-all duration-500">
                     <Icon className="w-6 h-6 text-neon-ink" />
                   </div>
-                  <span aria-hidden="true" className={`font-heading font-bold text-3xl tracking-tight transition-colors duration-500 ${i === active ? 'text-neon-ink' : 'text-datagrey/50'}`}>
+                  <span aria-hidden="true" className={`font-heading font-bold text-3xl tracking-tight transition-colors duration-500 ${i === active ? 'text-neon-ink' : 'text-datagrey'}`}>
                     {String(i + 1).padStart(2, '0')}
                   </span>
                 </div>

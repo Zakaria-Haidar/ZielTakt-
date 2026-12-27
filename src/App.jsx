@@ -4,7 +4,9 @@ import { MotionConfig } from 'framer-motion';
 import PageNotFound from './lib/PageNotFound';
 import Home from './pages/Home';
 import { staedte, townPath } from './data/staedte';
+import { LANGUAGES, checkPath } from './i18n/languages';
 
+const WebsiteCheck = lazy(() => import('./pages/WebsiteCheck'));
 const Impressum = lazy(() => import('./pages/Impressum'));
 const Datenschutz = lazy(() => import('./pages/Datenschutz'));
 const TownPage = lazy(() => import('./pages/TownPage'));
@@ -20,6 +22,9 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/en" element={<Home />} />
           <Route path="/ar" element={<Home />} />
+          {Object.keys(LANGUAGES).map((lang) => (
+            <Route key={lang} path={checkPath(lang)} element={<WebsiteCheck />} />
+          ))}
           <Route path="/impressum" element={<Impressum />} />
           <Route path="/datenschutz" element={<Datenschutz />} />
           {staedte.map((stadt) => (

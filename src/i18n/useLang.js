@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next';
-import { DEFAULT_LANG, LANGUAGES, sectionHref } from './languages';
+import { DEFAULT_LANG, LANGUAGES, checkPath, sectionHref } from './languages';
 
 // One hook for every component: the t() function plus the current language info.
 //   const { t, lang, isRtl, href } = useLang();
@@ -13,6 +13,7 @@ export default function useLang() {
     t,
     lang,
     isRtl: LANGUAGES[lang].dir === 'rtl',
-    href: (id) => sectionHref(lang, id),
+    // "check" is its own page, everything else a section of the home page.
+    href: (id) => (id === 'check' ? checkPath(lang) : sectionHref(lang, id)),
   };
 }

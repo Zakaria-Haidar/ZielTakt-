@@ -1,10 +1,12 @@
+import { useLocation } from 'react-router-dom';
 import useLang from '@/i18n/useLang';
-import { LANGUAGES, storeLang } from '@/i18n/languages';
+import { LANGUAGES, checkPath, storeLang } from '@/i18n/languages';
 
 // Plain links ("/" and "/ar"), so it works without JavaScript and every language
 // version is a real, crawlable URL. Clicking also remembers the choice.
 export default function LanguageSwitcher({ className = '', onNavigate }) {
   const { t, lang } = useLang();
+  const onCheck = useLocation().pathname.includes('website-check');
 
   return (
     <nav aria-label={t('nav.languageLabel')} className={`flex items-center gap-1 ${className}`}>
@@ -13,7 +15,7 @@ export default function LanguageSwitcher({ className = '', onNavigate }) {
         return (
           <a
             key={l.code}
-            href={l.path}
+            href={onCheck ? checkPath(l.code) : l.path}
             hrefLang={l.hreflang}
             lang={l.code}
             aria-current={active ? 'true' : undefined}

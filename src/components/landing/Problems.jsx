@@ -24,7 +24,7 @@ export default function Problems() {
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         <SectionDivider />
 
-        <div className="pt-16 pb-20 space-y-4">
+        <div className="pt-12 pb-12 space-y-4">
           <motion.span
             viewport={{ once: true }}
             className="text-neon-ink text-xs font-medium tracking-[0.3em] uppercase"

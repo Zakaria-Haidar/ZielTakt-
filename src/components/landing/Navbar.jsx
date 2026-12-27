@@ -20,10 +20,7 @@ export default function Navbar() {
 
   return (
     <>
-      <motion.nav
-        initial={{ y: -20 }}
-        animate={{ y: 0 }}
-        transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
+      <nav
         className={`fixed top-0 left-0 right-0 z-50 px-6 md:px-12 transition-all duration-300 ${
           scrolled
             ? 'py-3 bg-void/90 backdrop-blur-xl border-b border-ink/5 shadow-lg shadow-black/40'
@@ -31,11 +28,11 @@ export default function Navbar() {
         }`}
       >
         <div className="max-w-7xl mx-auto flex items-center justify-between gap-4">
-          <a href={homePath(lang)} className="flex items-center gap-2 group">
-            <img src="/zieltakt-logo.png" alt="ZielTakt" width="1082" height="229" className="zt-logo h-7 md:h-8 w-auto group-hover:opacity-90 transition-opacity duration-300" />
+          <a href={homePath(lang)} className="flex shrink-0 items-center gap-2 group">
+            <img src="/zieltakt-logo.webp" alt="ZielTakt" width="420" height="89" className="zt-logo h-7 md:h-8 w-auto group-hover:opacity-90 transition-opacity duration-300" />
           </a>
 
-          <div className="hidden lg:flex items-center gap-6 xl:gap-10">
+          <div className="hidden lg:flex items-center gap-5 xl:gap-8">
             {navLinks.map((link) => (
               <a
                 key={link.id}
@@ -52,7 +49,7 @@ export default function Navbar() {
             <LanguageSwitcher />
             <a
               href={href('contact')}
-              className="whitespace-nowrap glass rounded-full px-6 py-2.5 text-sm font-medium text-neon-ink hover:glow-blue transition-all duration-500 border border-neon/20 hover:border-neon/50"
+              className="whitespace-nowrap lg:max-xl:hidden glass rounded-full px-6 py-2.5 text-sm font-medium text-neon-ink hover:glow-blue transition-all duration-500 border border-neon/20 hover:border-neon/50"
             >
               {t('nav.cta')}
             </a>
@@ -71,7 +68,7 @@ export default function Navbar() {
             </button>
           </div>
         </div>
-      </motion.nav>
+      </nav>
 
       <AnimatePresence>
         {open && (

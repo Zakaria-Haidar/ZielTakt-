@@ -39,14 +39,19 @@ export default function GlassButton({ children, href, variant = 'primary', class
   const base = "relative inline-flex items-center justify-center rounded-full font-medium transition-[border-color,box-shadow,color,background-color,opacity] duration-500 overflow-hidden group disabled:opacity-60 disabled:cursor-not-allowed";
 
   const variants = {
+    cta: "zt-ember px-8 py-4 font-semibold text-base",
     primary: "glass px-8 py-4 text-neon-ink border border-neon/20 hover:border-neon/60 hover:glow-blue-strong text-base",
     secondary: "glass px-6 py-3 text-titanium border border-titanium/10 hover:border-neon/30 hover:text-neon-ink text-sm",
   };
 
   const content = (
     <>
-      <span className="absolute inset-0 bg-gradient-to-r from-neon/0 via-neon/5 to-neon/0 opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
-      <span className="absolute -inset-1 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-700 blur-xl bg-neon/10" />
+      {variant !== 'cta' && (
+        <>
+          <span className="absolute inset-0 bg-gradient-to-r from-neon/0 via-neon/5 to-neon/0 opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
+          <span className="absolute -inset-1 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-700 blur-xl bg-neon/10" />
+        </>
+      )}
       <motion.span style={magnet.label} className="relative z-10 tracking-wide inline-flex items-center gap-2">{children}</motion.span>
     </>
   );

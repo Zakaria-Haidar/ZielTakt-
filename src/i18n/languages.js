@@ -28,6 +28,9 @@ export const homePath = (lang) => LANGUAGES[lang]?.path ?? '/';
 // Link to a section of the home page in that language: "/#contact" or "/ar#contact".
 export const sectionHref = (lang, id) => `${homePath(lang)}#${id}`;
 
+// The Website-Check page: "/website-check", "/en/website-check", "/ar/website-check".
+export const checkPath = (lang) => (lang === DEFAULT_LANG || !LANGUAGES[lang] ? '/website-check' : `/${lang}/website-check`);
+
 // localStorage can throw (Safari private mode, blocked storage, sandboxed iframes),
 // so every access is wrapped. Failing just means "not remembered".
 export function readStoredLang() {

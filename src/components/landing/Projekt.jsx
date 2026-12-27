@@ -1,114 +1,42 @@
-import { useEffect, useRef, useState } from 'react';
-import { motion, useReducedMotion, useScroll, useSpring, useTransform } from 'framer-motion';
-import { CircleCheck, MapPin } from 'lucide-react';
-import FloatingIcons from './FloatingIcons';
+import { motion } from 'framer-motion';
 import SectionDivider from './SectionDivider';
 import { Arrow } from './icons';
 import useLang from '@/i18n/useLang';
 
-// Referenzen / Case Studies. Jeder Eintrag kann eine Website sein,
-// aber auch ein anderer Service (Automatisierung, AI-Assistent, ...).
-// Visuell: echtes Kundenlogo statt Screenshot, damit nichts veraltet, wenn
-// ein Kunde sein Website-Design später ändert.
-// Fixed data (logo, link, name) stays here; descriptions come from
-// projects.items.<id> in the translation files.
+// Case studies: real screenshots of the live client sites (public/work/<id>-d|m.webp,
+// 1200x750 desktop, 720w/1200w desktop, 240w phone). Retake them when a client site changes.
+// Descriptions come from projects.items.<id> in the translation files.
 const projects = [
-  {
-    id: 'swissline',
-    title: 'Auto Kosmetik Swissline',
-    logo: '/logo-swissline.webp',
-    // Emblem only (car + arc, no wordmark) for small thumbnails.
-    icon: '/logo-swissline-icon.webp',
-    // The logo has white/silver parts: always show it on a fixed dark backdrop,
-    // independent of the site theme.
-    backdrop: 'dark',
-    url: 'https://autokosmetik-swissline.de',
-  },
-  {
-    id: 'abeer',
-    title: 'Abeer Beauty Center',
-    logo: '/logo-abeer.svg',
-    url: 'https://abeerbeauty-center.de',
-  },
+  { id: 'swissline', title: 'Auto Kosmetik Swissline', url: 'https://autokosmetik-swissline.de', domain: 'autokosmetik-swissline.de', glow: 'rgb(220 20 20 / 0.35)' },
+  { id: 'abeer', title: 'Abeer Beauty Center', url: 'https://abeerbeauty-center.de', domain: 'abeerbeauty-center.de', glow: 'rgb(214 130 150 / 0.35)' },
 ];
 
-// Floating cards beside the heading (lg positions; mobile shows only the first).
-const FLOATERS = [
-  { Icon: MapPin, pos: 'lg:top-4 lg:end-[22%]', d: 6.8 },
-  { Icon: CircleCheck, pos: 'lg:top-16 lg:end-[2%]', d: 8 },
-];
-
-const MAX_TILT = 6; // degrees
-
-// Logo panel: rotating neon border beam, logo parallax on scroll and a soft 3D tilt
-// on hover. Tilt listeners only exist for a fine pointer; reduced motion gets a
-// static panel (no spin, no parallax, no tilt).
+// Browser window plus phone, tilted in perspective; flattens when hovered.
 function ProjectVisual({ project, alt, reverse }) {
-  const ref = useRef(null);
-  const reduce = useReducedMotion();
-  const [fine, setFine] = useState(false);
-  const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'end start'] });
-  const logoY = useTransform(scrollYProgress, [0, 1], [28, -28]);
-  const rotateX = useSpring(0, { stiffness: 180, damping: 20 });
-  const rotateY = useSpring(0, { stiffness: 180, damping: 20 });
-
-  useEffect(() => {
-    const mq = window.matchMedia('(hover: hover) and (pointer: fine)');
-    const update = () => setFine(mq.matches);
-    update();
-    mq.addEventListener('change', update);
-    return () => mq.removeEventListener('change', update);
-  }, []);
-
-  const tilt = fine && !reduce ? {
-    onMouseMove: (e) => {
-      const r = e.currentTarget.getBoundingClientRect();
-      rotateY.set(((e.clientX - r.left) / r.width - 0.5) * 2 * MAX_TILT);
-      rotateX.set(-((e.clientY - r.top) / r.height - 0.5) * 2 * MAX_TILT);
-    },
-    onMouseLeave: () => { rotateX.set(0); rotateY.set(0); },
-  } : {};
-
   return (
-    <motion.div
-      ref={ref}
-      initial={{ x: reverse ? 30 : -30 }}
-      whileInView={{ x: 0 }}
-      viewport={{ once: true }}
-      transition={{ duration: 0.8 }}
-      style={reduce ? undefined : { rotateX, rotateY, transformPerspective: 1100 }}
-      className={`group relative rounded-2xl p-px overflow-hidden ${reverse ? 'lg:order-2' : ''}`}
-      {...tilt}
+    <a
+      href={project.url}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={`${project.domain} – ${project.title}`}
+      className={`group relative block pb-8 [perspective:1400px] ${reverse ? 'lg:order-2' : ''}`}
     >
-      {/* Border beam: a conic sweep spinning behind the 1px gap */}
+      <div aria-hidden="true" className="absolute inset-6 rounded-full blur-[90px]" style={{ background: project.glow }} />
       <div
-        aria-hidden="true"
-        className="absolute -inset-[60%] animate-[spin_9s_linear_infinite] motion-reduce:animate-none bg-[conic-gradient(from_0deg,transparent_0deg,transparent_250deg,rgb(0_224_255/0.85)_320deg,transparent_360deg)]"
-      />
-      <div
-        className={`relative aspect-[4/3] rounded-[15px] overflow-hidden flex items-center justify-center ${
-          project.backdrop === 'dark'
-            ? 'bg-gradient-to-br from-[#1f2227] to-[#0d0e10]'
-            : 'bg-void'
-        }`}
+        className={`relative rounded-2xl overflow-hidden border border-white/10 bg-charcoal shadow-2xl shadow-black/60 transition-transform duration-700 ease-out motion-reduce:!transform-none ${
+          reverse ? 'lg:[transform:rotateY(-9deg)]' : 'lg:[transform:rotateY(9deg)]'
+        } group-hover:[transform:rotateY(0deg)]`}
       >
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-48 h-48 rounded-full bg-neon/10 blur-3xl pointer-events-none transition-transform duration-700 group-hover:scale-150" />
-        {/* Faint grid for depth */}
-        <svg aria-hidden="true" className="absolute inset-0 w-full h-full opacity-[0.07]">
-          <pattern id={`grid-${project.id}`} width="28" height="28" patternUnits="userSpaceOnUse">
-            <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#00E0FF" strokeWidth="0.6" />
-          </pattern>
-          <rect width="100%" height="100%" fill={`url(#grid-${project.id})`} />
-        </svg>
-        <motion.img
-          src={project.logo}
-          alt={alt}
-          loading="lazy"
-          style={reduce ? undefined : { y: logoY }}
-          className="relative w-2/3 max-w-[220px] h-auto object-contain transition-transform duration-700 group-hover:scale-105"
-        />
+        <div dir="ltr" className="flex items-center gap-1.5 px-4 py-2.5 border-b border-white/10">
+          {[0, 1, 2].map((i) => <span key={i} className="w-2.5 h-2.5 rounded-full bg-white/15" />)}
+          <span className="mx-auto text-[11px] text-datagrey">{project.domain}</span>
+        </div>
+        <img src={`/work/${project.id}-d.webp`} srcSet={`/work/${project.id}-d-720.webp 720w, /work/${project.id}-d.webp 1200w`} sizes="(min-width: 1024px) 560px, 340px" alt={alt} width="1200" height="750" loading="lazy" className="block w-full h-auto" />
       </div>
-    </motion.div>
+      <div className="absolute bottom-0 end-3 lg:-end-4 w-[24%] rounded-[18px] border-[5px] border-[#1c1d21] bg-void overflow-hidden shadow-2xl shadow-black/70 transition-transform duration-700 group-hover:-translate-y-3">
+        <img src={`/work/${project.id}-m-240.webp`} alt="" width="240" height="518" loading="lazy" className="block w-full h-auto" />
+      </div>
+    </a>
   );
 }
 
@@ -120,8 +48,7 @@ export default function Projekt() {
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         <SectionDivider />
 
-        <div className="relative pt-16 pb-16 space-y-4">
-          <FloatingIcons items={FLOATERS} />
+        <div className="relative pt-12 pb-12 space-y-4">
           <motion.span
             viewport={{ once: true }}
             className="text-neon-ink text-xs font-medium tracking-[0.3em] uppercase"
@@ -149,8 +76,7 @@ export default function Projekt() {
                 key={project.id}
                 className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center"
               >
-                {/* Echtes Kundenlogo statt Screenshot */}
-                <ProjectVisual project={project} alt={text.logoAlt} reverse={reverse} />
+                <ProjectVisual project={project} alt={text.shotAlt} reverse={reverse} />
 
                 {/* Text */}
                 <motion.div

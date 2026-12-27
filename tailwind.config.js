@@ -1,7 +1,8 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
     darkMode: ["class"],
-    content: ["./index.html", "./src/**/*.{ts,tsx,js,jsx}"],
+    // The Studio (src/studio, studio.html) has its own config: tailwind.studio.config.js.
+    content: ["./index.html", "./src/**/*.{ts,tsx,js,jsx}", "!./src/studio/**"],
   theme: {
   	extend: {
       fontFamily: {
@@ -16,6 +17,8 @@ module.exports = {
   		colors: {
   			background: 'hsl(var(--background))',
   			foreground: 'hsl(var(--foreground))',
+        // Accent for the one main action and the incoming enquiry. Dark text on it.
+        ember: '#F04A4E', // customer side of the loop and errors; readable on the dark background
         // Brand cyan: identical in both themes (fills, borders, glows).
         neon: {
           DEFAULT: '#00E0FF',
@@ -115,4 +118,4 @@ module.exports = {
   plugins: [
     require("tailwindcss-animate"),
   ],
-}
+}

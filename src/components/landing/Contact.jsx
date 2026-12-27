@@ -277,7 +277,7 @@ export default function Contact() {
               )}
               <p className="mt-4 text-datagrey text-xs leading-relaxed">
                 {t('contact.consent')}{' '}
-                <a href="/datenschutz" hrefLang="de" className="text-neon-ink hover:underline">{t('contact.consentLink')}</a>.
+                <a href="/datenschutz" hrefLang="de" className="text-neon-ink underline underline-offset-2">{t('contact.consentLink')}</a>.
               </p>
               {error && (
                 <p role="alert" className="mt-4 text-sm text-red-400 leading-relaxed">

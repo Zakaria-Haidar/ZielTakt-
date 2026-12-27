@@ -231,9 +231,6 @@ export default function Preise() {
           <p className="text-datagrey text-xs mt-6 max-w-2xl leading-relaxed">
             {t('pricing.automationNote')}
           </p>
-          <a href={href('design')} className="inline-flex items-center gap-2 mt-6 text-neon-ink text-sm font-medium hover:underline">
-            {t('design.pricingLink')} <span aria-hidden="true" className="inline-block rtl:-scale-x-100">→</span>
-          </a>
         </motion.div>
 
         {/* Closing CTA */}

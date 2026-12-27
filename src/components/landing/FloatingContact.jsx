@@ -133,16 +133,6 @@ export default function FloatingContact() {
             <CalendarCheck className="w-5 h-5" />
           </motion.a>
         )}
-        <motion.a
-          href={`mailto:${EMAIL}`}
-          aria-label={t('floating.emailAria')}
-          title={t('floating.emailAria')}
-          whileHover={{ scale: 1.08 }}
-          whileTap={{ scale: 0.96 }}
-          className="w-12 h-12 me-1 rounded-full flex items-center justify-center glass text-neon-ink border border-neon/30"
-        >
-          <Mail className="w-5 h-5" />
-        </motion.a>
       </div>
 
       {/* Mobile: chat button above the bottom bar */}

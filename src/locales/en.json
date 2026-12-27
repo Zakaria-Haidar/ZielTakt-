@@ -1,11 +1,30 @@
 {
   "nav": {
     "links": [
-      { "label": "Services", "id": "services" },
-      { "label": "Design", "id": "design" },
-      { "label": "About", "id": "about" },
-      { "label": "Service area", "id": "area" },
-      { "label": "Contact", "id": "contact" }
+      {
+        "label": "Work",
+        "id": "projekt"
+      },
+      {
+        "label": "Services",
+        "id": "services"
+      },
+      {
+        "label": "Pricing",
+        "id": "preise"
+      },
+      {
+        "label": "Website check",
+        "id": "check"
+      },
+      {
+        "label": "About",
+        "id": "warum"
+      },
+      {
+        "label": "Contact",
+        "id": "contact"
+      }
     ],
     "cta": "Start a project",
     "openMenu": "Open menu",
@@ -13,99 +32,28 @@
     "languageLabel": "Language"
   },
   "hero": {
-    "statCards": [
-      {
-        "value": 7,
-        "prefix": "",
-        "suffix": "",
-        "label": "days to launch",
-        "note": "Start package",
-        "placeholder": false
-      },
-      {
-        "value": 490,
-        "prefix": "from €",
-        "suffix": "",
-        "label": "one-time setup",
-        "note": "Start package",
-        "placeholder": false
-      },
-      { "value": 3, "prefix": "", "suffix": "", "label": "languages", "note": "DE · EN · AR", "placeholder": false },
-      {
-        "value": 98,
-        "prefix": "",
-        "suffix": "/100",
-        "label": "PageSpeed",
-        "note": "Example value",
-        "placeholder": true
-      }
-    ],
-    "badge": "Growth Systems · Konstanz",
-    "titleStart": "Professional websites for businesses",
-    "titleHighlight": "around Lake Constance.",
-    "text": "We build modern, trustworthy websites and digital systems so local customers find your business on Google and understand it at a glance.",
+    "badge": "Web design · Local SEO · Automation · Konstanz",
+    "titleStart": "Web design built for more enquiries",
+    "titleHighlight": "at Lake Constance.",
+    "text": "Website, Google visibility and automation from one source – so customers find you, trust you and get in touch.",
     "ctaPrimary": "Book a free intro call",
     "ctaWhatsApp": "Message on WhatsApp",
     "trustLine": "No obligation · Personal advice · Local to Lake Constance",
     "stats": [
-      { "value": "Local", "label": "Lake Constance" },
-      { "value": "Personal", "label": "Advice" },
-      { "value": "Fast", "label": "Delivery" }
-    ],
-    "dashboard": {
-      "name": "ZielTakt Studio",
-      "sub": "Sample dashboard",
-      "active": "Active",
-      "visibility": "Visibility",
-      "example": "Sample view",
-      "tiles": [
-        { "v": "SEO", "l": "Local ready" },
-        { "v": "A+", "l": "SSL security" },
-        { "v": "Fast", "l": "on mobile" }
-      ]
-    }
-  },
-  "design": {
-    "eyebrow": "More design services",
-    "title": "More than websites.",
-    "text": "Everything else your brand needs – designed in the same style as your website.",
-    "from": "from",
-    "cta": "Ask on WhatsApp",
-    "waMessage": "Hello ZielTakt, I am interested in: {{service}}",
-    "printNote": "All prices are for the design. Printing costs are paid separately by the customer – we are happy to recommend a print shop.",
-    "pricingLink": "Logo, business cards, CV & more: see more design services",
-    "items": [
       {
-        "icon": "logo",
-        "name": "Logo & branding",
-        "text": "Logo, colours and fonts that fit your business – with files for web and print.",
-        "price": "Price on request"
+        "value": "from €490",
+        "label": "setup"
       },
       {
-        "icon": "card",
-        "name": "Business cards",
-        "text": "Print-ready business cards in your brand style, single or double-sided.",
-        "price": "Price on request"
+        "value": "7 days",
+        "label": "to launch (Start)"
       },
       {
-        "icon": "cv",
-        "name": "CV design",
-        "text": "A clear, modern CV that stands out – in German, English or Arabic.",
-        "price": "Price on request"
-      },
-      {
-        "icon": "heart",
-        "name": "Wedding cards",
-        "text": "Invitations, save-the-dates and menu cards, designed just for you.",
-        "price": "Price on request"
-      },
-      {
-        "icon": "doc",
-        "name": "Document design",
-        "text": "Flyers, price lists, quotes and presentations in one consistent design.",
-        "price": "Price on request"
+        "value": "DE·EN·AR",
+        "label": "3 languages"
       }
-    ]
+    ],
+    "showProject": "View project"
   },
   "problems": {
     "eyebrow": "Sound familiar?",
@@ -138,15 +86,36 @@
     "p1": "ZielTakt is a digital growth studio from Konstanz. We build more than websites for local businesses: we combine design, visibility and automation into one system built to win new customers.",
     "p2": "Every website is made to measure: no site builder, no stock templates, but thoughtful design that fits your business and your customers. We know the Lake Constance region because we live and work here. And we speak German, English and Arabic.",
     "stats": [
-      { "value": "100%", "label": "Custom work" },
-      { "value": "Lake Constance", "label": "Region" },
-      { "value": "1:1", "label": "Support" }
+      {
+        "value": "100%",
+        "label": "Custom work"
+      },
+      {
+        "value": "Lake Constance",
+        "label": "Region"
+      },
+      {
+        "value": "1:1",
+        "label": "Support"
+      }
     ],
     "values": [
-      { "label": "Personal", "sub": "Direct contact, no call centre" },
-      { "label": "Real design", "sub": "Handmade, no site builder" },
-      { "label": "Reliable", "sub": "We keep our promises" },
-      { "label": "Fast", "sub": "From idea to launch" }
+      {
+        "label": "Personal",
+        "sub": "Direct contact, no call centre"
+      },
+      {
+        "label": "Real design",
+        "sub": "Handmade, no site builder"
+      },
+      {
+        "label": "Reliable",
+        "sub": "We keep our promises"
+      },
+      {
+        "label": "Fast",
+        "sub": "From idea to launch"
+      }
     ]
   },
   "services": {
@@ -273,10 +242,36 @@
     "automationTitle": "Automation & AI",
     "automationText": "Less manual work, more time for your business. Bookable individually, as part of a project or added later.",
     "automations": [
-      { "name": "Lead automation", "price": "from €250", "chf": "from CHF 290", "note": "New enquiry → forwarded instantly via WhatsApp/email" },
-      { "name": "Review automation", "price": "from €300", "chf": "from CHF 340", "note": "Automatically ask for a Google review after each job" },
-      { "name": "Follow-up automation", "price": "from €400", "chf": "from CHF 450", "note": "No reply? An automatic reminder so no enquiry gets lost" },
-      { "name": "AI assistant", "price": "from €750", "chf": "from CHF 850", "note": "Answers common questions automatically & captures new leads – in any language on request" }
+      {
+        "name": "Lead automation",
+        "price": "from €250",
+        "chf": "from CHF 290",
+        "note": "New enquiry → forwarded instantly via WhatsApp/email"
+      },
+      {
+        "name": "Review automation",
+        "price": "from €300",
+        "chf": "from CHF 340",
+        "note": "Automatically ask for a Google review after each job"
+      },
+      {
+        "name": "Follow-up automation",
+        "price": "from €400",
+        "chf": "from CHF 450",
+        "note": "No reply? An automatic reminder so no enquiry gets lost"
+      },
+      {
+        "name": "AI assistant",
+        "price": "from €750",
+        "chf": "from CHF 850",
+        "note": "Answers common questions automatically & captures new leads – in any language on request"
+      },
+      {
+        "name": "Custom development",
+        "price": "Price on request",
+        "chf": "Price on request",
+        "note": "Your own tools, apps or automations – from idea to launch. Free first call"
+      }
     ],
     "automationNote": "Running costs for the tools/software used are separate, depending on scope. Further automations (CRM integration, complete workflow systems) on request.",
     "cta": "Request a custom quote",
@@ -291,14 +286,24 @@
       "swissline": {
         "tag": "Konstanz · Car detailing",
         "description": "Premium car detailing from Konstanz. A modern website that shows craftsmanship and attention to detail, from the brand identity and design to direct booking requests.",
-        "facts": ["Custom design", "Logo & colour palette", "Mobile-first", "Direct booking request"],
-        "logoAlt": "Auto Kosmetik Swissline logo"
+        "facts": [
+          "Custom design",
+          "Logo & colour palette",
+          "Mobile-first",
+          "Direct booking request"
+        ],
+        "shotAlt": "Auto Kosmetik Swissline homepage"
       },
       "abeer": {
         "tag": "Beauty salon · Bilingual (DE/AR)",
         "description": "Beauty salon with a bilingual website (German & Arabic). A clear overview of services and a working contact form that delivers enquiries by email, designed for both language groups of its clientele.",
-        "facts": ["Bilingual DE/AR", "Custom design", "Contact form with email delivery", "Mobile-first"],
-        "logoAlt": "Abeer Beauty Center logo"
+        "facts": [
+          "Bilingual DE/AR",
+          "Custom design",
+          "Contact form with email delivery",
+          "Mobile-first"
+        ],
+        "shotAlt": "Abeer Beauty Center homepage"
       }
     }
   },
@@ -306,10 +311,26 @@
     "eyebrow": "Process",
     "title": "Four steps to your finished website.",
     "steps": [
-      { "title": "Get to know you", "time": "Day 1", "desc": "Free intro call. We clarify your goals, your customers and what the website needs to achieve." },
-      { "title": "Concept & design", "time": "3–5 days", "desc": "Layout, colours, fonts and content are designed. You see everything in advance and give feedback." },
-      { "title": "Development", "time": "5–10 days", "desc": "We build the website: responsive, fast, secure and easy to maintain." },
-      { "title": "Launch & handover", "time": "1–2 days", "desc": "The website goes live, Google visibility is set up, and you get a short walkthrough." }
+      {
+        "title": "Get to know you",
+        "time": "Day 1",
+        "desc": "Free intro call. We clarify your goals, your customers and what the website needs to achieve."
+      },
+      {
+        "title": "Concept & design",
+        "time": "3–5 days",
+        "desc": "Layout, colours, fonts and content are designed. You see everything in advance and give feedback."
+      },
+      {
+        "title": "Development",
+        "time": "5–10 days",
+        "desc": "We build the website: responsive, fast, secure and easy to maintain."
+      },
+      {
+        "title": "Launch & handover",
+        "time": "1–2 days",
+        "desc": "The website goes live, Google visibility is set up, and you get a short walkthrough."
+      }
     ]
   },
   "partner": {
@@ -368,10 +389,22 @@
     "eyebrow": "Contact",
     "title": "Let's talk.",
     "fields": {
-      "name": { "label": "Name", "placeholder": "Your name" },
-      "email": { "label": "Email", "placeholder": "you@company.com" },
-      "phone": { "label": "Phone (optional)", "placeholder": "+41 79 ..." },
-      "message": { "label": "Message", "placeholder": "Tell us about your project..." }
+      "name": {
+        "label": "Name",
+        "placeholder": "Your name"
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "you@company.com"
+      },
+      "phone": {
+        "label": "Phone (optional)",
+        "placeholder": "+41 79 ..."
+      },
+      "message": {
+        "label": "Message",
+        "placeholder": "Tell us about your project..."
+      }
     },
     "honeypot": "Website",
     "send": "Send message",
@@ -499,9 +532,150 @@
         "title": "One flat price",
         "text": "One-time setup, then one fixed monthly amount for everything – instead of paying for each service separately."
       }
-    ]
+    ],
+    "text": "ZielTakt is a digital growth studio from Konstanz. We build more than websites for local businesses: we combine design, visibility and automation into one system built to win new customers."
   },
   "common": {
     "showMore": "Show more"
+  },
+  "loop": {
+    "label": "How the system works: from Google to website, enquiry, booking and review",
+    "example": "Example flow",
+    "steps": [
+      {
+        "name": "Google",
+        "title": "Someone searches",
+        "detail": "Your business shows up on Google."
+      },
+      {
+        "name": "Website",
+        "title": "Your website",
+        "detail": "Clear offer, one button."
+      },
+      {
+        "name": "Enquiry",
+        "title": "New enquiry",
+        "detail": "“Are you free on Friday?”"
+      },
+      {
+        "name": "Booking",
+        "title": "Booked",
+        "detail": "Fri 2:30 pm, in the calendar."
+      },
+      {
+        "name": "Review",
+        "title": "Review",
+        "detail": "After the visit: a short request."
+      }
+    ]
+  },
+  "check": {
+    "eyebrow": "Free website check",
+    "title": "Where is your website losing enquiries?",
+    "sub": "Enter your address and see the main weak points in seconds. Free, no sign-up.",
+    "teaser": "How good is your website?",
+    "inputLabel": "Your website address",
+    "placeholder": "your-website.com",
+    "button": "Check for free",
+    "running": "Checking your page…",
+    "errors": {
+      "invalid": "Please enter a valid web address, for example your-website.com.",
+      "unreachable": "We could not reach that page. Is the address right?",
+      "blocked": "This site blocks automated checks. Request a personal report below.",
+      "notHtml": "There is no web page at this address.",
+      "rate": "Too many checks. Please try again in a minute.",
+      "generic": "That did not work. Please try again."
+    },
+    "scoreTitle": "Result for",
+    "verdict": {
+      "good": "A solid base.",
+      "mid": "There is a lot more in it.",
+      "low": "Enquiries are getting lost here."
+    },
+    "groups": {
+      "found": "Being found",
+      "trust": "Tech and trust",
+      "enquiry": "Enquiries"
+    },
+    "limited": "Your page builds its content with JavaScript. We could not check some points.",
+    "topTitle": "What I would change first",
+    "allTitle": "All checks",
+    "allGood": "None of the checked weak points found.",
+    "state": {
+      "ok": "OK",
+      "fail": "Missing",
+      "unknown": "Not checkable"
+    },
+    "speed": {
+      "title": "Speed on phones",
+      "running": "Measuring, this takes up to half a minute…",
+      "score": "out of 100",
+      "lcp": "main content after {{lcp}} s",
+      "source": "Measured by Google PageSpeed"
+    },
+    "disclaimer": "Automated check of this one page only. It does not replace a personal analysis or legal advice.",
+    "privacy": "The address is used for the check only.",
+    "lead": {
+      "title": "Request a personal report",
+      "text": "I look at your site myself and send you the next steps, usually within 2 working days. Free.",
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone (optional)",
+      "send": "Request report",
+      "sending": "Sending…",
+      "sent": "✓ Received. I will be in touch.",
+      "error": "Sending failed. Please write to",
+      "book": "Rather talk? Book a 15-minute call"
+    },
+    "items": {
+      "indexable": {
+        "name": "Visible to Google",
+        "why": "The page asks Google not to show it, so nobody finds you there."
+      },
+      "title": {
+        "name": "Page title",
+        "why": "It is your headline on Google and should name service and town (10–70 characters)."
+      },
+      "description": {
+        "name": "Google description",
+        "why": "Without a good one Google picks its own text, often the wrong one."
+      },
+      "heading": {
+        "name": "Main headline",
+        "why": "Visitors cannot see at a glance what you offer."
+      },
+      "localData": {
+        "name": "Business data for Google",
+        "why": "Structured data helps Google read your trade, address and opening hours."
+      },
+      "https": {
+        "name": "Secure connection (HTTPS)",
+        "why": "Browsers warn visitors about the page. Trust is gone at once."
+      },
+      "mobile": {
+        "name": "Set up for phones",
+        "why": "The page is hard to read on a phone, where people often look first."
+      },
+      "legal": {
+        "name": "Imprint and privacy policy",
+        "why": "We find no links to them. Both are usually required in Germany."
+      },
+      "altText": {
+        "name": "Image descriptions",
+        "why": "Google and screen readers cannot tell what your pictures show."
+      },
+      "sharing": {
+        "name": "Preview image when shared",
+        "why": "Shared on WhatsApp, your page shows no picture."
+      },
+      "tapContact": {
+        "name": "One tap to call or WhatsApp",
+        "why": "If people have to copy your number, fewer get in touch."
+      },
+      "enquiry": {
+        "name": "Form or online booking",
+        "why": "Outside opening hours nobody can reach you."
+      }
+    }
   }
 }

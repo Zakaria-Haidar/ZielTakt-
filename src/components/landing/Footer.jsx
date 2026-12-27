@@ -55,7 +55,7 @@ export default function Footer() {
           {/* Brand */}
           <div className="col-span-2 md:col-span-3 lg:col-span-1 space-y-4">
             <div className="flex items-center gap-2">
-              <a href={homePath(lang)}><img src="/zieltakt-logo.png" alt="ZielTakt" width="1082" height="229" className="zt-logo h-7 w-auto" /></a>
+              <a href={homePath(lang)}><img src="/zieltakt-logo.webp" alt="ZielTakt" width="420" height="89" className="zt-logo h-7 w-auto" /></a>
             </div>
             <p className="text-datagrey text-sm leading-relaxed max-w-xs">
               {t('footer.tagline')}

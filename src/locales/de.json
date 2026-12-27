@@ -1,11 +1,30 @@
 {
   "nav": {
     "links": [
-      { "label": "Leistungen", "id": "services" },
-      { "label": "Design", "id": "design" },
-      { "label": "Über uns", "id": "about" },
-      { "label": "Einzugsgebiet", "id": "area" },
-      { "label": "Kontakt", "id": "contact" }
+      {
+        "label": "Projekte",
+        "id": "projekt"
+      },
+      {
+        "label": "Leistungen",
+        "id": "services"
+      },
+      {
+        "label": "Preise",
+        "id": "preise"
+      },
+      {
+        "label": "Website-Check",
+        "id": "check"
+      },
+      {
+        "label": "Über uns",
+        "id": "warum"
+      },
+      {
+        "label": "Kontakt",
+        "id": "contact"
+      }
     ],
     "cta": "Projekt starten",
     "openMenu": "Menü öffnen",
@@ -13,85 +32,28 @@
     "languageLabel": "Sprache"
   },
   "hero": {
-    "statCards": [
-      { "value": 7, "prefix": "", "suffix": "", "label": "Tage bis live", "note": "Paket Start", "placeholder": false },
-      {
-        "value": 490,
-        "prefix": "ab ",
-        "suffix": "€",
-        "label": "einmalige Einrichtung",
-        "note": "Paket Start",
-        "placeholder": false
-      },
-      { "value": 3, "prefix": "", "suffix": "", "label": "Sprachen", "note": "DE · EN · AR", "placeholder": false },
-      { "value": 98, "prefix": "", "suffix": "/100", "label": "PageSpeed", "note": "Beispielwert", "placeholder": true }
-    ],
-    "badge": "Growth Systems · Konstanz",
-    "titleStart": "Professionelle Websites für Unternehmen",
+    "badge": "Webdesign · Local SEO · Automatisierung · Konstanz",
+    "titleStart": "Webdesign für mehr Anfragen",
     "titleHighlight": "am Bodensee.",
-    "text": "Wir gestalten moderne, vertrauenswürdige Websites und digitale Lösungen, damit lokale Kunden Ihr Unternehmen bei Google finden und sofort verstehen.",
+    "text": "Website, Google-Sichtbarkeit und Automatisierung aus einer Hand – damit Kunden Sie finden, Ihnen vertrauen und sich melden.",
     "ctaPrimary": "Kostenloses Erstgespräch sichern",
     "ctaWhatsApp": "WhatsApp schreiben",
     "trustLine": "Unverbindlich · Persönliche Beratung · Lokal am Bodensee",
     "stats": [
-      { "value": "Lokal", "label": "Bodensee" },
-      { "value": "Persönlich", "label": "Beratung" },
-      { "value": "Schnell", "label": "Umsetzung" }
-    ],
-    "dashboard": {
-      "name": "ZielTakt Studio",
-      "sub": "Beispiel-Dashboard",
-      "active": "Aktiv",
-      "visibility": "Sichtbarkeit",
-      "example": "Beispielansicht",
-      "tiles": [
-        { "v": "SEO", "l": "Lokal optimiert" },
-        { "v": "A+", "l": "SSL-Sicherheit" },
-        { "v": "Schnell", "l": "auf dem Handy" }
-      ]
-    }
-  },
-  "design": {
-    "eyebrow": "Weitere Design-Services",
-    "title": "Mehr als Websites.",
-    "text": "Alles, was Ihr Auftritt sonst noch braucht – gestaltet im gleichen Stil wie Ihre Website.",
-    "from": "ab",
-    "cta": "Per WhatsApp anfragen",
-    "waMessage": "Hallo ZielTakt, ich interessiere mich für: {{service}}",
-    "printNote": "Alle Preise für das Design. Druckkosten trägt der Kunde separat – wir empfehlen gern eine passende Druckerei.",
-    "pricingLink": "Logo, Visitenkarten, CV & mehr: Weitere Design-Services ansehen",
-    "items": [
       {
-        "icon": "logo",
-        "name": "Logo & Branding",
-        "text": "Logo, Farben und Schriften, die zu Ihrem Betrieb passen – mit Dateien für Web und Druck.",
-        "price": "Preis auf Anfrage"
+        "value": "ab 490 €",
+        "label": "Einrichtung"
       },
       {
-        "icon": "card",
-        "name": "Visitenkarten",
-        "text": "Druckfertige Visitenkarten im Stil Ihrer Marke, ein- oder zweiseitig.",
-        "price": "Preis auf Anfrage"
+        "value": "7 Tage",
+        "label": "bis live (Start)"
       },
       {
-        "icon": "cv",
-        "name": "CV-Design",
-        "text": "Ein klarer, moderner Lebenslauf, der auffällt – auf Deutsch, Englisch oder Arabisch.",
-        "price": "Preis auf Anfrage"
-      },
-      {
-        "icon": "heart",
-        "name": "Hochzeitskarten",
-        "text": "Einladungen, Save-the-Date und Menükarten, persönlich gestaltet.",
-        "price": "Preis auf Anfrage"
-      },
-      {
-        "icon": "doc",
-        "name": "Dokumenten-Gestaltung",
-        "text": "Flyer, Preislisten, Angebote und Präsentationen im einheitlichen Design.",
-        "price": "Preis auf Anfrage"
+        "value": "DE·EN·AR",
+        "label": "3 Sprachen"
       }
-    ]
+    ],
+    "showProject": "Projekt ansehen"
   },
   "problems": {
     "eyebrow": "Kennen Sie das?",
@@ -124,15 +86,36 @@
     "p1": "ZielTakt ist ein digitales Growth-Studio aus Konstanz. Wir bauen für lokale Unternehmen mehr als nur Websites – wir verbinden Design, Sichtbarkeit und Automatisierung zu einem System, das darauf ausgelegt ist, neue Kunden zu gewinnen.",
     "p2": "Für uns ist jede Website Maßarbeit: kein Baukasten, keine Standard-Vorlagen, sondern durchdachtes Design, das zu Ihrem Unternehmen und Ihren Kunden passt. Wir verstehen die Bodensee-Region, weil wir hier arbeiten und leben.",
     "stats": [
-      { "value": "100%", "label": "Maßarbeit" },
-      { "value": "Bodensee", "label": "Region" },
-      { "value": "1:1", "label": "Betreuung" }
+      {
+        "value": "100%",
+        "label": "Maßarbeit"
+      },
+      {
+        "value": "Bodensee",
+        "label": "Region"
+      },
+      {
+        "value": "1:1",
+        "label": "Betreuung"
+      }
     ],
     "values": [
-      { "label": "Persönlich", "sub": "Direkter Kontakt, kein Callcenter" },
-      { "label": "Echtes Design", "sub": "Handgemacht, kein Baukasten" },
-      { "label": "Verlässlich", "sub": "Was wir versprechen, halten wir" },
-      { "label": "Schnell", "sub": "Von Idee bis Launch" }
+      {
+        "label": "Persönlich",
+        "sub": "Direkter Kontakt, kein Callcenter"
+      },
+      {
+        "label": "Echtes Design",
+        "sub": "Handgemacht, kein Baukasten"
+      },
+      {
+        "label": "Verlässlich",
+        "sub": "Was wir versprechen, halten wir"
+      },
+      {
+        "label": "Schnell",
+        "sub": "Von Idee bis Launch"
+      }
     ]
   },
   "services": {
@@ -259,10 +242,36 @@
     "automationTitle": "Automation & AI",
     "automationText": "Weniger manuelle Arbeit, mehr Zeit für Ihr Geschäft. Einzeln buchbar, ob als Teil eines Projekts oder später ergänzt.",
     "automations": [
-      { "name": "Lead-Automatisierung", "price": "ab 250 €", "chf": "ab CHF 290", "note": "Neue Anfrage → sofortige Weiterleitung per WhatsApp/E-Mail" },
-      { "name": "Bewertungs-Automatisierung", "price": "ab 300 €", "chf": "ab CHF 340", "note": "Nach Auftragsabschluss automatisch um eine Google-Bewertung bitten" },
-      { "name": "Follow-up-Automatisierung", "price": "ab 400 €", "chf": "ab CHF 450", "note": "Keine Antwort? Automatische Erinnerung, damit keine Anfrage verloren geht" },
-      { "name": "AI-Assistent", "price": "ab 750 €", "chf": "ab CHF 850", "note": "Beantwortet häufige Fragen automatisch & erfasst neue Leads – auf Wunsch in jeder Sprache" }
+      {
+        "name": "Lead-Automatisierung",
+        "price": "ab 250 €",
+        "chf": "ab CHF 290",
+        "note": "Neue Anfrage → sofortige Weiterleitung per WhatsApp/E-Mail"
+      },
+      {
+        "name": "Bewertungs-Automatisierung",
+        "price": "ab 300 €",
+        "chf": "ab CHF 340",
+        "note": "Nach Auftragsabschluss automatisch um eine Google-Bewertung bitten"
+      },
+      {
+        "name": "Follow-up-Automatisierung",
+        "price": "ab 400 €",
+        "chf": "ab CHF 450",
+        "note": "Keine Antwort? Automatische Erinnerung, damit keine Anfrage verloren geht"
+      },
+      {
+        "name": "AI-Assistent",
+        "price": "ab 750 €",
+        "chf": "ab CHF 850",
+        "note": "Beantwortet häufige Fragen automatisch & erfasst neue Leads – auf Wunsch in jeder Sprache"
+      },
+      {
+        "name": "Individuelle Entwicklung",
+        "price": "Preis nach Umfang",
+        "chf": "Preis nach Umfang",
+        "note": "Eigene Tools, Apps oder Automationen – von der Idee bis zum Livegang. Erstgespräch kostenlos"
+      }
     ],
     "automationNote": "Laufende Betriebskosten für eingesetzte Tools/Software separat, je nach Umfang. Weitere Automationen (CRM-Anbindung, komplette Workflow-Systeme) auf Anfrage.",
     "cta": "Individuelles Angebot auf Anfrage",
@@ -277,14 +286,24 @@
       "swissline": {
         "tag": "Konstanz · Fahrzeugaufbereitung",
         "description": "Premium-Fahrzeugaufbereitung aus Konstanz. Eine moderne Website, die Handwerk und Liebe zum Detail zeigt, von der Markenwelt über das Design bis zur direkten Buchungsanfrage.",
-        "facts": ["Individuelles Design", "Logo & Farbwelt", "Mobile-First", "Direkte Buchungsanfrage"],
-        "logoAlt": "Auto Kosmetik Swissline Logo"
+        "facts": [
+          "Individuelles Design",
+          "Logo & Farbwelt",
+          "Mobile-First",
+          "Direkte Buchungsanfrage"
+        ],
+        "shotAlt": "Startseite von Auto Kosmetik Swissline"
       },
       "abeer": {
         "tag": "Kosmetikstudio · Zweisprachig (DE/AR)",
         "description": "Kosmetikstudio mit zweisprachiger Website (Deutsch & Arabisch). Klare Leistungsübersicht, funktionierendes Kontaktformular mit direkter Anfrage per E-Mail, ausgelegt für beide Sprachgruppen der Kundschaft.",
-        "facts": ["Zweisprachig DE/AR", "Individuelles Design", "Kontaktformular inkl. E-Mail-Zustellung", "Mobile-First"],
-        "logoAlt": "Abeer Beauty Center Logo"
+        "facts": [
+          "Zweisprachig DE/AR",
+          "Individuelles Design",
+          "Kontaktformular inkl. E-Mail-Zustellung",
+          "Mobile-First"
+        ],
+        "shotAlt": "Startseite des Abeer Beauty Center"
       }
     }
   },
@@ -292,10 +311,26 @@
     "eyebrow": "Ablauf",
     "title": "In vier Schritten zur fertigen Website.",
     "steps": [
-      { "title": "Kennenlernen", "time": "Tag 1", "desc": "Kostenloses Erstgespräch. Wir klären Ihre Ziele, Ihre Kunden und was die Website leisten soll." },
-      { "title": "Konzept & Design", "time": "3–5 Tage", "desc": "Layout, Farben, Schriften und Inhalte werden entworfen. Sie sehen alles vorab und geben Feedback." },
-      { "title": "Entwicklung", "time": "5–10 Tage", "desc": "Wir setzen die Website um: responsive, schnell, sicher und pflegeleicht." },
-      { "title": "Launch & Übergabe", "time": "1–2 Tage", "desc": "Website geht live, Google-Sichtbarkeit wird eingerichtet, Sie bekommen eine kurze Einführung." }
+      {
+        "title": "Kennenlernen",
+        "time": "Tag 1",
+        "desc": "Kostenloses Erstgespräch. Wir klären Ihre Ziele, Ihre Kunden und was die Website leisten soll."
+      },
+      {
+        "title": "Konzept & Design",
+        "time": "3–5 Tage",
+        "desc": "Layout, Farben, Schriften und Inhalte werden entworfen. Sie sehen alles vorab und geben Feedback."
+      },
+      {
+        "title": "Entwicklung",
+        "time": "5–10 Tage",
+        "desc": "Wir setzen die Website um: responsive, schnell, sicher und pflegeleicht."
+      },
+      {
+        "title": "Launch & Übergabe",
+        "time": "1–2 Tage",
+        "desc": "Website geht live, Google-Sichtbarkeit wird eingerichtet, Sie bekommen eine kurze Einführung."
+      }
     ]
   },
   "partner": {
@@ -350,10 +385,22 @@
     "eyebrow": "Kontakt",
     "title": "Lassen Sie uns sprechen.",
     "fields": {
-      "name": { "label": "Name", "placeholder": "Ihr Name" },
-      "email": { "label": "E-Mail", "placeholder": "ihre@email.de" },
-      "phone": { "label": "Telefon (optional)", "placeholder": "+49 151 ..." },
-      "message": { "label": "Nachricht", "placeholder": "Erzählen Sie uns von Ihrem Projekt..." }
+      "name": {
+        "label": "Name",
+        "placeholder": "Ihr Name"
+      },
+      "email": {
+        "label": "E-Mail",
+        "placeholder": "ihre@email.de"
+      },
+      "phone": {
+        "label": "Telefon (optional)",
+        "placeholder": "+49 151 ..."
+      },
+      "message": {
+        "label": "Nachricht",
+        "placeholder": "Erzählen Sie uns von Ihrem Projekt..."
+      }
     },
     "honeypot": "Website",
     "send": "Nachricht senden",
@@ -481,9 +528,150 @@
         "title": "Ein fester Preis",
         "text": "Einmal einrichten, dann ein fester Monatsbetrag für alles. Statt jede Leistung einzeln zu bezahlen."
       }
-    ]
+    ],
+    "text": "ZielTakt ist ein digitales Growth-Studio aus Konstanz. Wir bauen für lokale Unternehmen mehr als nur Websites – wir verbinden Design, Sichtbarkeit und Automatisierung zu einem System, das darauf ausgelegt ist, neue Kunden zu gewinnen."
   },
   "common": {
     "showMore": "Mehr anzeigen"
+  },
+  "loop": {
+    "label": "So arbeitet das System: von Google über Website, Anfrage und Termin bis zur Bewertung",
+    "example": "Beispielablauf",
+    "steps": [
+      {
+        "name": "Google",
+        "title": "Jemand sucht",
+        "detail": "Ihr Betrieb wird bei Google gefunden."
+      },
+      {
+        "name": "Website",
+        "title": "Ihre Website",
+        "detail": "Klares Angebot, ein Button."
+      },
+      {
+        "name": "Anfrage",
+        "title": "Neue Anfrage",
+        "detail": "„Haben Sie Freitag noch frei?“"
+      },
+      {
+        "name": "Termin",
+        "title": "Termin gebucht",
+        "detail": "Fr, 14:30 Uhr, steht im Kalender."
+      },
+      {
+        "name": "Bewertung",
+        "title": "Bewertung",
+        "detail": "Nach dem Besuch: kurze Bitte darum."
+      }
+    ]
+  },
+  "check": {
+    "eyebrow": "Kostenloser Website-Check",
+    "title": "Wo verliert Ihre Website Anfragen?",
+    "sub": "Adresse eingeben und in wenigen Sekunden die wichtigsten Schwachstellen sehen. Kostenlos, ohne Anmeldung.",
+    "teaser": "Wie gut ist Ihre Website?",
+    "inputLabel": "Adresse Ihrer Website",
+    "placeholder": "ihre-website.de",
+    "button": "Kostenlos prüfen",
+    "running": "Wir prüfen Ihre Seite…",
+    "errors": {
+      "invalid": "Bitte geben Sie eine gültige Web-Adresse ein, zum Beispiel ihre-website.de.",
+      "unreachable": "Die Seite war nicht erreichbar. Stimmt die Adresse?",
+      "blocked": "Die Seite blockiert automatische Prüfungen. Fordern Sie unten einen persönlichen Bericht an.",
+      "notHtml": "Unter dieser Adresse liegt keine Webseite.",
+      "rate": "Zu viele Prüfungen. Bitte in einer Minute noch einmal.",
+      "generic": "Das hat nicht geklappt. Bitte versuchen Sie es erneut."
+    },
+    "scoreTitle": "Ergebnis für",
+    "verdict": {
+      "good": "Solide Basis.",
+      "mid": "Da geht deutlich mehr.",
+      "low": "Hier gehen Anfragen verloren."
+    },
+    "groups": {
+      "found": "Gefunden werden",
+      "trust": "Technik und Vertrauen",
+      "enquiry": "Anfragen"
+    },
+    "limited": "Ihre Seite lädt Inhalte erst per JavaScript. Einige Punkte konnten wir nicht prüfen.",
+    "topTitle": "Das würde ich zuerst ändern",
+    "allTitle": "Alle Prüfpunkte",
+    "allGood": "Keine der geprüften Schwachstellen gefunden.",
+    "state": {
+      "ok": "Passt",
+      "fail": "Fehlt",
+      "unknown": "Nicht prüfbar"
+    },
+    "speed": {
+      "title": "Ladezeit am Handy",
+      "running": "Wird gemessen, das dauert bis zu einer halben Minute…",
+      "score": "von 100",
+      "lcp": "größter Inhalt nach {{lcp}} s",
+      "source": "Messung: Google PageSpeed"
+    },
+    "disclaimer": "Automatische Prüfung nur dieser einen Seite. Sie ersetzt keine persönliche Analyse und keine Rechtsberatung.",
+    "privacy": "Die Adresse wird nur für die Prüfung verwendet.",
+    "lead": {
+      "title": "Persönlichen Bericht anfordern",
+      "text": "Ich sehe mir Ihre Seite selbst an und schicke Ihnen die nächsten Schritte, in der Regel innerhalb von 2 Werktagen. Kostenlos.",
+      "name": "Name",
+      "email": "E-Mail",
+      "phone": "Telefon (optional)",
+      "send": "Bericht anfordern",
+      "sending": "Wird gesendet…",
+      "sent": "✓ Angekommen. Ich melde mich.",
+      "error": "Senden fehlgeschlagen. Schreiben Sie uns bitte an",
+      "book": "Lieber direkt sprechen? 15-Minuten-Termin buchen"
+    },
+    "items": {
+      "indexable": {
+        "name": "Für Google sichtbar",
+        "why": "Die Seite bittet Google, sie nicht anzuzeigen. So findet Sie dort niemand."
+      },
+      "title": {
+        "name": "Seitentitel",
+        "why": "Er ist Ihre Überschrift in Google und sollte Leistung und Ort nennen (10–70 Zeichen)."
+      },
+      "description": {
+        "name": "Beschreibung für Google",
+        "why": "Ohne passende Beschreibung wählt Google selbst einen Text, oft den falschen."
+      },
+      "heading": {
+        "name": "Hauptüberschrift",
+        "why": "Besucher sehen nicht auf einen Blick, was Sie anbieten."
+      },
+      "localData": {
+        "name": "Firmendaten für Google",
+        "why": "Strukturierte Daten helfen Google, Branche, Adresse und Öffnungszeiten richtig zu lesen."
+      },
+      "https": {
+        "name": "Sichere Verbindung (HTTPS)",
+        "why": "Browser warnen vor der Seite. Das kostet sofort Vertrauen."
+      },
+      "mobile": {
+        "name": "Für Handys eingerichtet",
+        "why": "Am Handy ist die Seite schwer zu lesen, und dort wird oft zuerst gesucht."
+      },
+      "legal": {
+        "name": "Impressum und Datenschutz",
+        "why": "Wir finden keine Links dazu. Beides ist in der Regel Pflicht."
+      },
+      "altText": {
+        "name": "Bildbeschreibungen",
+        "why": "Google und Screenreader erfahren nicht, was auf Ihren Bildern ist."
+      },
+      "sharing": {
+        "name": "Vorschaubild beim Teilen",
+        "why": "Wird Ihre Seite per WhatsApp geteilt, fehlt das Bild."
+      },
+      "tapContact": {
+        "name": "Anrufen oder WhatsApp mit einem Tipp",
+        "why": "Muss man die Nummer erst abschreiben, melden sich weniger."
+      },
+      "enquiry": {
+        "name": "Formular oder Online-Termin",
+        "why": "Außerhalb der Öffnungszeiten kann niemand anfragen."
+      }
+    }
   }
 }

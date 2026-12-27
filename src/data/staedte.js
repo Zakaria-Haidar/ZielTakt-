@@ -11,7 +11,7 @@ const towns = [
     land: "DE",
     lang: "de-DE",
     keyword: "Webdesign Konstanz",
-    title: "Webdesign & Local SEO für Unternehmen in Konstanz | ZielTakt",
+    title: "Webdesign Konstanz: Websites & Local SEO | ZielTakt",
     metaDescription:
       "Webdesign aus Konstanz: schnelle Websites, Google-Profil und lokales SEO für Betriebe in Konstanz und Umgebung. Persönlich vor Ort, fester Ansprechpartner.",
     h1: "Webdesign in Konstanz",
@@ -80,7 +80,7 @@ const towns = [
     land: "DE",
     lang: "de-DE",
     keyword: "Webdesigner Singen",
-    title: "Webdesign & Local SEO für Unternehmen in Singen | ZielTakt",
+    title: "Webdesign Singen: Websites & Local SEO | ZielTakt",
     metaDescription:
       "Websites für Betriebe in Singen und im Hegau: mobil schnell, bei Google sichtbar, auf Wunsch zweisprachig. Persönliche Betreuung aus Konstanz.",
     h1: "Webdesign für Betriebe in Singen",
@@ -145,7 +145,7 @@ const towns = [
     land: "DE",
     lang: "de-DE",
     keyword: "Webdesign Radolfzell",
-    title: "Webdesign & Local SEO für Unternehmen in Radolfzell | ZielTakt",
+    title: "Webdesign Radolfzell: Websites & Local SEO | ZielTakt",
     metaDescription:
       "Webdesign für Radolfzell, die Höri und den Untersee: Websites und Google-Profile für Handwerk, Gastronomie und Ferienvermietung. Persönlich aus Konstanz.",
     h1: "Webdesign in Radolfzell und am Untersee",
@@ -202,7 +202,7 @@ const towns = [
     land: "CH",
     lang: "de-CH",
     keyword: "Webdesign Kreuzlingen",
-    title: "Webdesign & Local SEO für Unternehmen in Kreuzlingen | ZielTakt",
+    title: "Webdesign Kreuzlingen: Websites & Local SEO | ZielTakt",
     metaDescription:
       "Webseiten für KMU in Kreuzlingen und im Thurgau: Offerte in CHF, Datenschutz nach revDSG, persönliche Betreuung direkt von der Grenze in Konstanz.",
     h1: "Webdesign für Kreuzlingen und den Thurgau",
@@ -259,7 +259,7 @@ const towns = [
     lang: "de-DE",
     lage: "Am Nordufer gegenüber von Konstanz · mit dem Katamaran rund 50 Minuten",
     keyword: "Webdesign Friedrichshafen",
-    title: "Webdesign & Local SEO für Unternehmen in Friedrichshafen | ZielTakt",
+    title: "Webdesign Friedrichshafen: Websites & Local SEO | ZielTakt",
     metaDescription:
       "Websites und Google-Sichtbarkeit für Betriebe in Friedrichshafen: schnelle Seiten, gepflegtes Google-Profil, Online-Buchung. Persönlich betreut aus Konstanz, direkt über den See.",
     h1: "Websites für Betriebe in Friedrichshafen",
@@ -294,7 +294,7 @@ const towns = [
     lang: "de-DE",
     lage: "Gegenüber von Konstanz am Nordufer · rund 15 Minuten mit der Fähre",
     keyword: "Webdesign Meersburg",
-    title: "Webdesign & Local SEO für Unternehmen in Meersburg | ZielTakt",
+    title: "Webdesign Meersburg: Websites & Local SEO | ZielTakt",
     metaDescription:
       "Webdesign für Hotels, Weingüter, Gastronomie und Läden in Meersburg: Websites für Gäste aus aller Welt, Google-Profil, Online-Buchung. Aus Konstanz, eine Fährfahrt entfernt.",
     h1: "Webdesign für Meersburg: für Gäste und Einheimische",
@@ -331,7 +331,7 @@ const towns = [
     lang: "de-DE",
     lage: "Am Überlinger See, nördlich von Konstanz · rund 35 Minuten mit Auto und Fähre",
     keyword: "Webdesign Überlingen",
-    title: "Webdesign & Local SEO für Unternehmen in Überlingen | ZielTakt",
+    title: "Webdesign Überlingen: Websites & Local SEO | ZielTakt",
     metaDescription:
       "Websites für Praxen, Therapeuten, Gastronomie und Handwerk in Überlingen: klar, vertrauenswürdig, bei Google sichtbar. Persönlich betreut von ZielTakt aus Konstanz.",
     h1: "Webdesign in Überlingen am Bodensee",
@@ -366,7 +366,7 @@ const towns = [
     lang: "de-DE",
     lage: "Rund 30 km nordwestlich von Konstanz · am Kreuz von A98 und A81",
     keyword: "Webdesign Stockach",
-    title: "Webdesign & Local SEO für Unternehmen in Stockach | ZielTakt",
+    title: "Webdesign Stockach: Websites & Local SEO | ZielTakt",
     metaDescription:
       "Webdesign für Handwerk, Gewerbe und Einzelhandel in Stockach: Websites, die Aufträge bringen, Google-Profil und Bewerbungen. Persönlich betreut aus Konstanz.",
     h1: "Websites für Handwerk und Gewerbe in Stockach",
@@ -401,7 +401,7 @@ const towns = [
     lang: "de-CH",
     lage: "Rund 30 km südwestlich von Konstanz · Hauptort des Kantons Thurgau, Schweiz",
     keyword: "Webdesign Frauenfeld",
-    title: "Webdesign & Local SEO für Unternehmen in Frauenfeld | ZielTakt",
+    title: "Webdesign Frauenfeld: Websites & Local SEO | ZielTakt",
     metaDescription:
       "Webseiten für KMU in Frauenfeld und im Thurgau: Preise in Franken, Schweizer Schreibweise, revDSG-konform, Google-Profil. ZielTakt aus Konstanz, eine halbe Stunde entfernt.",
     h1: "Webdesign für KMU in Frauenfeld",
@@ -438,7 +438,7 @@ const towns = [
     lang: "de-CH",
     lage: "Rund 45 km westlich von Konstanz · am Hochrhein, Kanton Schaffhausen",
     keyword: "Webdesign Schaffhausen",
-    title: "Webdesign & Local SEO für Unternehmen in Schaffhausen | ZielTakt",
+    title: "Webdesign Schaffhausen: Websites & Local SEO | ZielTakt",
     metaDescription:
       "Webseiten für Betriebe in Schaffhausen: für Kundschaft aus der Schweiz und dem deutschen Umland, Preise in CHF, Google-Profil, Online-Buchung. Von ZielTakt am Bodensee.",
     h1: "Webseiten für Schaffhauser Betriebe am Hochrhein",
@@ -473,7 +473,7 @@ const towns = [
     lang: "de-CH",
     lage: "Rund 40 km südöstlich von Konstanz · Zentrum der Ostschweiz",
     keyword: "Webdesign St. Gallen",
-    title: "Webdesign & Local SEO für Unternehmen in St. Gallen | ZielTakt",
+    title: "Webdesign St. Gallen: Websites & Local SEO | ZielTakt",
     metaDescription:
       "Webdesign für KMU in St. Gallen und der Ostschweiz: schnelle Webseiten, Google-Profil, Online-Buchung, revDSG-konform, Preise in CHF. Persönlich betreut von ZielTakt.",
     h1: "Webdesign für Unternehmen in St. Gallen",
@@ -508,7 +508,7 @@ const towns = [
     lang: "de-CH",
     lage: "Rund 55 km südwestlich von Konstanz · Kanton Zürich",
     keyword: "Webdesign Winterthur",
-    title: "Webdesign & Local SEO für Unternehmen in Winterthur | ZielTakt",
+    title: "Webdesign Winterthur: Websites & Local SEO | ZielTakt",
     metaDescription:
       "Webseiten für KMU, Studios und Handwerk in Winterthur: fester Monatspreis in CHF statt Agenturstunden, Google-Profil, Online-Buchung. ZielTakt vom Bodensee.",
     h1: "Webseiten für Winterthurer KMU",
@@ -543,7 +543,7 @@ const towns = [
     lang: "de-CH",
     lage: "Rund 75 km südwestlich von Konstanz · direkt mit dem Zug in gut einer Stunde",
     keyword: "Webdesign Zürich",
-    title: "Webdesign & Local SEO für Unternehmen in Zürich | ZielTakt",
+    title: "Webdesign Zürich: Websites & Local SEO | ZielTakt",
     metaDescription:
       "Webdesign für kleine Unternehmen in Zürich: professionelle Webseite, Google-Profil und Online-Buchung zum festen Monatspreis in CHF. Mehrsprachig, persönlich betreut.",
     h1: "Webdesign für kleine Unternehmen in Zürich",

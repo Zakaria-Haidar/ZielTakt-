@@ -1,18 +1,10 @@
 import { motion } from 'framer-motion';
-import { Bot, Euro, Gauge, Languages, MessageCircle, ShieldCheck } from 'lucide-react';
-import FloatingIcons from './FloatingIcons';
+import { Bot, Euro, Languages } from 'lucide-react';
 import SectionDivider from './SectionDivider';
 import { WhatsAppIcon } from './icons';
 import useLang from '@/i18n/useLang';
 
 const ICONS = { languages: Languages, whatsapp: WhatsAppIcon, bot: Bot, euro: Euro };
-
-// Floating cards beside the heading (lg positions; mobile shows only the first).
-const FLOATERS = [
-  { Icon: ShieldCheck, pos: 'lg:top-2 lg:end-[28%]', d: 6.2 },
-  { Icon: Gauge, pos: 'lg:top-20 lg:end-[6%]', d: 7.6 },
-  { Icon: MessageCircle, pos: 'lg:-top-4 lg:end-[52%]', d: 8.4 },
-];
 
 // Short "Warum ZielTakt": four differentiators, no competitor named.
 export default function WhyZielTakt() {
@@ -23,12 +15,12 @@ export default function WhyZielTakt() {
     <section id="warum" className="relative bg-void py-16 md:py-24">
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         <SectionDivider />
-        <div className="relative pt-16 pb-12 space-y-4">
-          <FloatingIcons items={FLOATERS} />
+        <div className="relative pt-12 pb-10 space-y-4">
           <span className="text-neon-ink text-xs font-medium tracking-[0.3em] uppercase">{t('why.eyebrow')}</span>
           <h2 className="font-heading font-bold text-titanium tracking-[-0.04em]" style={{ fontSize: 'clamp(2rem, 4vw, 3.5rem)' }}>
             {t('why.title')}
           </h2>
+          <p className="text-datagrey text-lg max-w-3xl leading-relaxed">{t('why.text')}</p>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {items.map((it, i) => {
